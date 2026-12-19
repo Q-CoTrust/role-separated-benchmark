@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="291.6pt" viewBox="0 0 518.4 291.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-02T10:58:57.065488</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 291.6 
+L 518.4 291.6 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #f8faff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 138.096702 186.624 
+L 138.096702 50.1552 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #0b1636; stroke-opacity: 0.72; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_2">
+      <defs>
+       <path id="md2b2ff846c" d="M 0 0 
+L 0 2.5 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#md2b2ff846c" x="105.52601" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="105.52601" y="198.6805" transform="rotate(-0 105.52601 198.6805)" id="fig_boundary_and_roles_v7-text-0001">−0.04</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="138.096702" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="138.096702" y="198.6805" transform="rotate(-0 138.096702 198.6805)" id="fig_boundary_and_roles_v7-text-0002">0.00</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="170.667395" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="170.667395" y="198.6805" transform="rotate(-0 170.667395 198.6805)" id="fig_boundary_and_roles_v7-text-0003">0.04</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="203.238088" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="203.238088" y="198.6805" transform="rotate(-0 203.238088 198.6805)" id="fig_boundary_and_roles_v7-text-0004">0.08</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="235.80878" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="235.80878" y="198.6805" transform="rotate(-0 235.80878 198.6805)" id="fig_boundary_and_roles_v7-text-0005">0.12</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="174.738732" y="211.798578" transform="rotate(-0 174.738732 211.798578)" id="fig_boundary_and_roles_v7-text-0006">Paired net-utility difference</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="me06b7fb91a" d="M 0 0 
+L -2.5 0 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#me06b7fb91a" x="93.312" y="66.170769" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="87.812" y="69.449019" transform="rotate(-0 87.812 69.449019)" id="fig_boundary_and_roles_v7-text-0007">Pooled · separable</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="93.312" y="99.816923" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="87.812" y="103.095173" transform="rotate(-0 87.812 103.095173)" id="fig_boundary_and_roles_v7-text-0008">Pooled · high-order</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="93.312" y="133.463077" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="87.812" y="136.741327" transform="rotate(-0 87.812 136.741327)" id="fig_boundary_and_roles_v7-text-0009">Local · separable</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="93.312" y="167.109231" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="87.812" y="170.387481" transform="rotate(-0 87.812 170.387481)" id="fig_boundary_and_roles_v7-text-0010">Local · high-order</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 139.728158 59.441538 
+L 151.391647 59.441538 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #315efb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 138.143703 72.9 
+L 149.274304 72.9 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #315efb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 113.944616 93.087692 
+L 126.855037 93.087692 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #ff3d8d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 106.021705 106.546154 
+L 123.897354 106.546154 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #ff3d8d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 160.675378 126.733846 
+L 173.800469 126.733846 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #315efb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 137.393548 140.192308 
+L 148.692431 140.192308 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #58677e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 135.185728 160.38 
+L 147.801624 160.38 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #58677e; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 194.641131 173.838462 
+L 205.850949 173.838462 
+" clip-path="url(#p56dc2a2911)" style="fill: none; stroke: #315efb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 93.312 186.624 
+L 256.165463 186.624 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mfb9452d990" d="M 0 2.915476 
+C 0.773193 2.915476 1.514823 2.608283 2.061553 2.061553 
+C 2.608283 1.514823 2.915476 0.773193 2.915476 0 
+C 2.915476 -0.773193 2.608283 -1.514823 2.061553 -2.061553 
+C 1.514823 -2.608283 0.773193 -2.915476 0 -2.915476 
+C -0.773193 -2.915476 -1.514823 -2.608283 -2.061553 -2.061553 
+C -2.608283 -1.514823 -2.915476 -0.773193 -2.915476 0 
+C -2.915476 0.773193 -2.608283 1.514823 -2.061553 2.061553 
+C -1.514823 2.608283 -0.773193 2.915476 0 2.915476 
+z
+" style="stroke: #315efb; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#mfb9452d990" x="145.640663" y="59.441538" style="fill: #315efb; stroke: #315efb; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="223.594771" y="61.608148" transform="rotate(-0 223.594771 61.608148)" id="fig_boundary_and_roles_v7-text-0011">+0.009</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m05d575985f" d="M -0 4.123106 
+L 4.123106 0 
+L 0 -4.123106 
+L -4.123106 -0 
+z
+" style="stroke: #315efb; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m05d575985f" x="143.582734" y="72.9" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="223.594771" y="75.066609" transform="rotate(-0 223.594771 75.066609)" id="fig_boundary_and_roles_v7-text-0012">+0.007</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m55f2cd29df" d="M 0 2.915476 
+C 0.773193 2.915476 1.514823 2.608283 2.061553 2.061553 
+C 2.608283 1.514823 2.915476 0.773193 2.915476 0 
+C 2.915476 -0.773193 2.608283 -1.514823 2.061553 -2.061553 
+C 1.514823 -2.608283 0.773193 -2.915476 0 -2.915476 
+C -0.773193 -2.915476 -1.514823 -2.608283 -2.061553 -2.061553 
+C -2.608283 -1.514823 -2.915476 -0.773193 -2.915476 0 
+C -2.915476 0.773193 -2.608283 1.514823 -2.061553 2.061553 
+C -1.514823 2.608283 -0.773193 2.915476 0 2.915476 
+z
+" style="stroke: #ff3d8d; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m55f2cd29df" x="120.607503" y="93.087692" style="fill: #ff3d8d; stroke: #ff3d8d; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #ff3d8d" x="223.594771" y="95.254302" transform="rotate(-0 223.594771 95.254302)" id="fig_boundary_and_roles_v7-text-0013">-0.021</text>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m85493fd5a1" d="M -0 4.123106 
+L 4.123106 0 
+L 0 -4.123106 
+L -4.123106 -0 
+z
+" style="stroke: #ff3d8d; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m85493fd5a1" x="114.972161" y="106.546154" style="fill: #f8faff; stroke: #ff3d8d; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #ff3d8d" x="223.594771" y="108.712763" transform="rotate(-0 223.594771 108.712763)" id="fig_boundary_and_roles_v7-text-0014">-0.028</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#mfb9452d990" x="167.20903" y="126.733846" style="fill: #315efb; stroke: #315efb; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="223.594771" y="128.900456" transform="rotate(-0 223.594771 128.900456)" id="fig_boundary_and_roles_v7-text-0015">+0.036</text>
+   </g>
+   <g id="PathCollection_6">
+    <defs>
+     <path id="m3a1e5fa3f3" d="M -0 4.123106 
+L 4.123106 0 
+L 0 -4.123106 
+L -4.123106 -0 
+z
+" style="stroke: #58677e; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m3a1e5fa3f3" x="143.147808" y="140.192308" style="fill: #f8faff; stroke: #58677e; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #58677e" x="223.594771" y="142.358917" transform="rotate(-0 223.594771 142.358917)" id="fig_boundary_and_roles_v7-text-0016">+0.006</text>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m3acfb1e12c" d="M 0 2.915476 
+C 0.773193 2.915476 1.514823 2.608283 2.061553 2.061553 
+C 2.608283 1.514823 2.915476 0.773193 2.915476 0 
+C 2.915476 -0.773193 2.608283 -1.514823 2.061553 -2.061553 
+C 1.514823 -2.608283 0.773193 -2.915476 0 -2.915476 
+C -0.773193 -2.915476 -1.514823 -2.608283 -2.061553 -2.061553 
+C -2.608283 -1.514823 -2.915476 -0.773193 -2.915476 0 
+C -2.915476 0.773193 -2.608283 1.514823 -2.061553 2.061553 
+C -1.514823 2.608283 -0.773193 2.915476 0 2.915476 
+z
+" style="stroke: #58677e; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m3acfb1e12c" x="141.560053" y="160.38" style="fill: #58677e; stroke: #58677e; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #58677e" x="223.594771" y="162.546609" transform="rotate(-0 223.594771 162.546609)" id="fig_boundary_and_roles_v7-text-0017">+0.004</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p56dc2a2911)">
+     <use xlink:href="#m05d575985f" x="200.381904" y="173.838462" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="223.594771" y="176.005071" transform="rotate(-0 223.594771 176.005071)" id="fig_boundary_and_roles_v7-text-0018">+0.076</text>
+   </g>
+   <g id="text_19">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="93.312" y="35.13908" transform="rotate(-0 93.312 35.13908)" id="fig_boundary_and_roles_v7-text-0019">a</text>
+   </g>
+   <g id="text_20">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="106.340277" y="35.128017" transform="rotate(-0 106.340277 35.128017)" id="fig_boundary_and_roles_v7-text-0020">Eight-cell adoption boundary</text>
+   </g>
+   <g id="text_21">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #58677e" x="93.312" y="42.529371" transform="rotate(-0 93.312 42.529371)" id="fig_boundary_and_roles_v7-text-0021">full A+I+T − strong trust-classical</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_19">
+    <path d="M 339.627863 106.865698 
+L 510.624 106.865698 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #d9e2f2; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 370.027177 186.624 
+L 370.027177 50.1552 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #0b1636; stroke-opacity: 0.72; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="370.027177" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="370.027177" y="198.6805" transform="rotate(-0 370.027177 198.6805)" id="fig_boundary_and_roles_v7-text-0022">0.00</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="408.026318" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="408.026318" y="198.6805" transform="rotate(-0 408.026318 198.6805)" id="fig_boundary_and_roles_v7-text-0023">0.05</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="446.02546" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="446.02546" y="198.6805" transform="rotate(-0 446.02546 198.6805)" id="fig_boundary_and_roles_v7-text-0024">0.10</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#md2b2ff846c" x="484.024601" y="186.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="484.024601" y="198.6805" transform="rotate(-0 484.024601 198.6805)" id="fig_boundary_and_roles_v7-text-0025">0.15</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="425.125932" y="211.798578" transform="rotate(-0 425.125932 211.798578)" id="fig_boundary_and_roles_v7-text-0026">Paired net-utility effect</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="57.99419" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="61.27244" transform="rotate(-0 334.127863 61.27244)" id="fig_boundary_and_roles_v7-text-0027">A only</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="77.542793" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="80.821043" transform="rotate(-0 334.127863 80.821043)" id="fig_boundary_and_roles_v7-text-0028">I only</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="97.091397" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="100.369647" transform="rotate(-0 334.127863 100.369647)" id="fig_boundary_and_roles_v7-text-0029">T only</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="116.64" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="120.2355" transform="rotate(-0 334.127863 120.2355)" id="fig_boundary_and_roles_v7-text-0030">A | I,T</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="136.188603" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="139.784103" transform="rotate(-0 334.127863 139.784103)" id="fig_boundary_and_roles_v7-text-0031">I | A,T</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="155.737207" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="159.332707" transform="rotate(-0 334.127863 159.332707)" id="fig_boundary_and_roles_v7-text-0032">T | A,I</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#me06b7fb91a" x="339.627863" y="175.28581" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text data-containment="free" style="font-weight: 600; font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="334.127863" y="178.53031" transform="rotate(-0 334.127863 178.53031)" id="fig_boundary_and_roles_v7-text-0033">Full 111 − 000</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_32">
+    <path d="M 432.693599 57.99419 
+L 445.20927 57.99419 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #6f79f7; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 369.166196 77.542793 
+L 379.666333 77.542793 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #008fa8; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 424.508395 97.091397 
+L 436.669225 97.091397 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #8250df; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 361.682144 116.64 
+L 371.029081 116.64 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #6f79f7; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 345.770489 136.188603 
+L 357.906766 136.188603 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #008fa8; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 425.031105 155.737207 
+L 437.760229 155.737207 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #8250df; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 422.704429 175.28581 
+L 433.271988 175.28581 
+" clip-path="url(#p0188cc3698)" style="fill: none; stroke: #315efb; stroke-width: 1.55; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 339.627863 186.624 
+L 510.624 186.624 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_9">
+    <defs>
+     <path id="m10342a034f" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #6f79f7; stroke-width: 1.45"/>
+    </defs>
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m10342a034f" x="439.125801" y="57.99419" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_34">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="60.160799" transform="rotate(-0 472.624859 60.160799)" id="fig_boundary_and_roles_v7-text-0034">+0.091</text>
+   </g>
+   <g id="PathCollection_10">
+    <defs>
+     <path id="m02b660a4ed" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #008fa8; stroke-width: 1.45"/>
+    </defs>
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m02b660a4ed" x="374.529019" y="77.542793" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_35">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="79.709403" transform="rotate(-0 472.624859 79.709403)" id="fig_boundary_and_roles_v7-text-0035">+0.006</text>
+   </g>
+   <g id="PathCollection_11">
+    <defs>
+     <path id="m5c9e666a02" d="M 0 -3 
+L -3 3 
+L 3 3 
+z
+" style="stroke: #8250df; stroke-width: 1.45"/>
+    </defs>
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m5c9e666a02" x="430.550274" y="97.091397" style="fill: #f8faff; stroke: #8250df; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="99.258006" transform="rotate(-0 472.624859 99.258006)" id="fig_boundary_and_roles_v7-text-0036">+0.080</text>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m10342a034f" x="366.498147" y="116.64" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="118.806609" transform="rotate(-0 472.624859 118.806609)" id="fig_boundary_and_roles_v7-text-0037">-0.005</text>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m02b660a4ed" x="351.841183" y="136.188603" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="138.355213" transform="rotate(-0 472.624859 138.355213)" id="fig_boundary_and_roles_v7-text-0038">-0.024</text>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m5c9e666a02" x="431.228638" y="155.737207" style="fill: #f8faff; stroke: #8250df; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="157.903816" transform="rotate(-0 472.624859 157.903816)" id="fig_boundary_and_roles_v7-text-0039">+0.081</text>
+   </g>
+   <g id="PathCollection_15">
+    <defs>
+     <path id="m1157d1b480" d="M -0 4.242641 
+L 4.242641 0 
+L 0 -4.242641 
+L -4.242641 -0 
+z
+" style="stroke: #315efb; stroke-width: 1.45"/>
+    </defs>
+    <g clip-path="url(#p0188cc3698)">
+     <use xlink:href="#m1157d1b480" x="428.160031" y="175.28581" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.45"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="472.624859" y="177.452419" transform="rotate(-0 472.624859 177.452419)" id="fig_boundary_and_roles_v7-text-0040">+0.076</text>
+   </g>
+   <g id="text_41">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="339.627863" y="35.13908" transform="rotate(-0 339.627863 35.13908)" id="fig_boundary_and_roles_v7-text-0041">b</text>
+   </g>
+   <g id="text_42">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="353.307554" y="35.13908" transform="rotate(-0 353.307554 35.13908)" id="fig_boundary_and_roles_v7-text-0042">Separated role effects</text>
+   </g>
+   <g id="text_43">
+    <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #58677e" x="339.627863" y="42.529371" transform="rotate(-0 339.627863 42.529371)" id="fig_boundary_and_roles_v7-text-0043">paired marginal and conditional contrasts</text>
+   </g>
+  </g>
+  <g id="text_44">
+   <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="510.624" y="286.3512" transform="rotate(-0 510.624 286.3512)" id="fig_boundary_and_roles_v7-text-0044">Points are paired means; lines are 95% seed-bootstrap intervals (n = 30).</text>
+  </g>
+  <g id="legend_1">
+   <g id="text_45">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="89.176" y="244.139984" transform="rotate(-0 89.176 244.139984)" id="fig_boundary_and_roles_v7-text-0045">Panel a · color = interval conclusion; marker = channel</text>
+   </g>
+   <g id="line2d_39">
+    <path d="M 96.92593 253.849969 
+L 102.15843 253.849969 
+L 107.39093 253.849969 
+" style="fill: none; stroke: #315efb; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m58850a0f37" d="M 0 2.15 
+C 0.570187 2.15 1.117097 1.923462 1.52028 1.52028 
+C 1.923462 1.117097 2.15 0.570187 2.15 0 
+C 2.15 -0.570187 1.923462 -1.117097 1.52028 -1.52028 
+C 1.117097 -1.923462 0.570187 -2.15 0 -2.15 
+C -0.570187 -2.15 -1.117097 -1.923462 -1.52028 -1.52028 
+C -1.923462 -1.117097 -2.15 -0.570187 -2.15 0 
+C -2.15 0.570187 -1.923462 1.117097 -1.52028 1.52028 
+C -1.117097 1.923462 -0.570187 2.15 0 2.15 
+z
+" style="stroke: #315efb"/>
+    </defs>
+    <g>
+     <use xlink:href="#m58850a0f37" x="102.15843" y="253.849969" style="fill: #315efb; stroke: #315efb"/>
+    </g>
+   </g>
+   <g id="text_46">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="109.93893" y="257.034969" transform="rotate(-0 109.93893 257.034969)" id="fig_boundary_and_roles_v7-text-0046">Full &gt; strong</text>
+   </g>
+   <g id="line2d_40">
+    <path d="M 96.92593 266.753484 
+L 102.15843 266.753484 
+L 107.39093 266.753484 
+" style="fill: none; stroke: #ff3d8d; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m750de7334c" d="M 0 2.15 
+C 0.570187 2.15 1.117097 1.923462 1.52028 1.52028 
+C 1.923462 1.117097 2.15 0.570187 2.15 0 
+C 2.15 -0.570187 1.923462 -1.117097 1.52028 -1.52028 
+C 1.117097 -1.923462 0.570187 -2.15 0 -2.15 
+C -0.570187 -2.15 -1.117097 -1.923462 -1.52028 -1.52028 
+C -1.923462 -1.117097 -2.15 -0.570187 -2.15 0 
+C -2.15 0.570187 -1.923462 1.117097 -1.52028 1.52028 
+C -1.117097 1.923462 -0.570187 2.15 0 2.15 
+z
+" style="stroke: #ff3d8d"/>
+    </defs>
+    <g>
+     <use xlink:href="#m750de7334c" x="102.15843" y="266.753484" style="fill: #ff3d8d; stroke: #ff3d8d"/>
+    </g>
+   </g>
+   <g id="text_47">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="109.93893" y="269.938484" transform="rotate(-0 109.93893 269.938484)" id="fig_boundary_and_roles_v7-text-0047">Full &lt; strong</text>
+   </g>
+   <g id="line2d_41">
+    <path d="M 163.409961 253.849969 
+L 168.642461 253.849969 
+L 173.874961 253.849969 
+" style="fill: none; stroke: #58677e; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m9fa22163a9" d="M 0 2.15 
+C 0.570187 2.15 1.117097 1.923462 1.52028 1.52028 
+C 1.923462 1.117097 2.15 0.570187 2.15 0 
+C 2.15 -0.570187 1.923462 -1.117097 1.52028 -1.52028 
+C 1.117097 -1.923462 0.570187 -2.15 0 -2.15 
+C -0.570187 -2.15 -1.117097 -1.923462 -1.52028 -1.52028 
+C -1.923462 -1.117097 -2.15 -0.570187 -2.15 0 
+C -2.15 0.570187 -1.923462 1.117097 -1.52028 1.52028 
+C -1.117097 1.923462 -0.570187 2.15 0 2.15 
+z
+" style="stroke: #58677e"/>
+    </defs>
+    <g>
+     <use xlink:href="#m9fa22163a9" x="168.642461" y="253.849969" style="fill: #58677e; stroke: #58677e"/>
+    </g>
+   </g>
+   <g id="text_48">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="176.422961" y="257.034969" transform="rotate(-0 176.422961 257.034969)" id="fig_boundary_and_roles_v7-text-0048">CI includes 0</text>
+   </g>
+   <g id="line2d_42">
+    <defs>
+     <path id="mea826a319f" d="M 0 2.6 
+C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478 
+C 2.326048 1.350908 2.6 0.689528 2.6 0 
+C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478 
+C 1.350908 -2.326048 0.689528 -2.6 0 -2.6 
+C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478 
+C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0 
+C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478 
+C -1.350908 2.326048 -0.689528 2.6 0 2.6 
+z
+" style="stroke: #0b1636"/>
+    </defs>
+    <g>
+     <use xlink:href="#mea826a319f" x="168.642461" y="266.744953" style="fill: #0b1636; stroke: #0b1636"/>
+    </g>
+   </g>
+   <g id="text_49">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="176.422961" y="269.929953" transform="rotate(-0 176.422961 269.929953)" id="fig_boundary_and_roles_v7-text-0049">1-bit</text>
+   </g>
+   <g id="line2d_43">
+    <defs>
+     <path id="m66201f608f" d="M -0 3.676955 
+L 3.676955 0 
+L 0 -3.676955 
+L -3.676955 -0 
+z
+" style="stroke: #0b1636; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m66201f608f" x="236.556898" y="253.849969" style="fill: #f8faff; stroke: #0b1636; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_50">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="244.337398" y="257.034969" transform="rotate(-0 244.337398 257.034969)" id="fig_boundary_and_roles_v7-text-0050">Restricted</text>
+   </g>
+  </g>
+  <g id="legend_2">
+   <g id="text_51">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="380.297781" y="244.148516" transform="rotate(-0 380.297781 244.148516)" id="fig_boundary_and_roles_v7-text-0051">Panel b · role color / shape</text>
+   </g>
+   <g id="line2d_44">
+    <defs>
+     <path id="mb36b78c20f" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #6f79f7; stroke-width: 1.2"/>
+    </defs>
+    <g>
+     <use xlink:href="#mb36b78c20f" x="359.509969" y="253.8585" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_52">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="371.157969" y="257.0435" transform="rotate(-0 371.157969 257.0435)" id="fig_boundary_and_roles_v7-text-0052">A analytical</text>
+   </g>
+   <g id="line2d_45">
+    <defs>
+     <path id="mebae7072cc" d="M -2.5 2.5 
+L 2.5 2.5 
+L 2.5 -2.5 
+L -2.5 -2.5 
+z
+" style="stroke: #008fa8; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#mebae7072cc" x="359.509969" y="266.762016" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_53">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="371.157969" y="269.947016" transform="rotate(-0 371.157969 269.947016)" id="fig_boundary_and_roles_v7-text-0053">I infrastructure</text>
+   </g>
+   <g id="line2d_46">
+    <defs>
+     <path id="mca4a760702" d="M 0 -2.5 
+L -2.5 2.5 
+L 2.5 2.5 
+z
+" style="stroke: #8250df; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#mca4a760702" x="441.409969" y="253.8585" style="fill: #f8faff; stroke: #8250df; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_54">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="453.057969" y="257.0435" transform="rotate(-0 453.057969 257.0435)" id="fig_boundary_and_roles_v7-text-0054">T trust control</text>
+   </g>
+   <g id="line2d_47">
+    <defs>
+     <path id="madebbb8a18" d="M -0 3.394113 
+L 3.394113 0 
+L 0 -3.394113 
+L -3.394113 -0 
+z
+" style="stroke: #315efb; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#madebbb8a18" x="441.409969" y="266.753484" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_55">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="453.057969" y="269.938484" transform="rotate(-0 453.057969 269.938484)" id="fig_boundary_and_roles_v7-text-0055">Full 111 − 000</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p56dc2a2911">
+   <rect x="93.312" y="46.656" width="162.853463" height="139.968"/>
+  </clipPath>
+  <clipPath id="p0188cc3698">
+   <rect x="339.627863" y="46.656" width="170.996137" height="139.968"/>
+  </clipPath>
+ </defs>
+</svg>

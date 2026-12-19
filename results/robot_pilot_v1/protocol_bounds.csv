@@ -1,0 +1,6 @@
+protocol,decision_time_classical_bits,success_probability,evidence_status
+classical_no_communication,0,0.5555555556,exact_enumeration
+ideal_quantum_no_communication,0,0.5833333333,closed_form_literature_strategy
+classical_one_way_one_bit,1,0.6666666667,exact_enumeration
+classical_one_bit_each_way,2,0.7777777778,exact_enumeration
+classical_full_location_sharing,4,1.0000000000,constructive_upper_control

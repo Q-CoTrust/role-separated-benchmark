@@ -1,0 +1,813 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="234pt" viewBox="0 0 518.4 234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-02T10:48:13.421245</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 234 
+L 518.4 234 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #f8faff"/>
+  </g>
+  <g id="axes_1">
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="m30338361c3" d="M 50.394462 -139.055826 
+L 50.394462 -130.605007 
+L 69.086769 -97.563798 
+L 87.779077 -85.179809 
+L 106.471385 -77.695527 
+L 125.163692 -75.518182 
+L 125.163692 -80.798243 
+L 125.163692 -80.798243 
+L 106.471385 -84.132302 
+L 87.779077 -94.707054 
+L 69.086769 -109.866137 
+L 50.394462 -139.055826 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#m30338361c3" x="0" y="234" style="fill: #58677e; fill-opacity: 0.07"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_2">
+    <defs>
+     <path id="m638b41c4e4" d="M 50.394462 -168.313898 
+L 50.394462 -163.469306 
+L 69.086769 -133.571639 
+L 87.779077 -113.988804 
+L 106.471385 -98.965124 
+L 125.163692 -91.739401 
+L 125.163692 -94.869334 
+L 125.163692 -94.869334 
+L 106.471385 -103.075203 
+L 87.779077 -119.596147 
+L 69.086769 -137.790245 
+L 50.394462 -168.313898 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#m638b41c4e4" x="0" y="234" style="fill: #6f79f7; fill-opacity: 0.07"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_3">
+    <defs>
+     <path id="m672f4f183b" d="M 50.394462 -148.853878 
+L 50.394462 -144.349156 
+L 69.086769 -132.673484 
+L 87.779077 -122.453232 
+L 106.471385 -113.893545 
+L 125.163692 -105.6608 
+L 125.163692 -110.083531 
+L 125.163692 -110.083531 
+L 106.471385 -117.26911 
+L 87.779077 -126.631352 
+L 69.086769 -137.83107 
+L 50.394462 -148.853878 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#m672f4f183b" x="0" y="234" style="fill: #008fa8; fill-opacity: 0.07"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_4">
+    <defs>
+     <path id="m17cd87257e" d="M 50.394462 -181.881818 
+L 50.394462 -175.131709 
+L 69.086769 -164.911116 
+L 87.779077 -160.366589 
+L 106.471385 -149.629557 
+L 125.163692 -144.526405 
+L 125.163692 -152.705397 
+L 125.163692 -152.705397 
+L 106.471385 -157.740847 
+L 87.779077 -166.708106 
+L 69.086769 -170.777019 
+L 50.394462 -181.881818 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#m17cd87257e" x="0" y="234" style="fill: #315efb; fill-opacity: 0.1"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="md346d4d7d6" d="M 0 0 
+L 0 2.5 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#md346d4d7d6" x="50.394462" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="50.394462" y="175.8565" transform="rotate(-0 50.394462 175.8565)" id="fig_stress_tests_v7-text-0001">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="87.779077" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="87.779077" y="175.8565" transform="rotate(-0 87.779077 175.8565)" id="fig_stress_tests_v7-text-0002">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="125.163692" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="125.163692" y="175.8565" transform="rotate(-0 125.163692 175.8565)" id="fig_stress_tests_v7-text-0003">40%</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="101.798308" y="188.974578" transform="rotate(-0 101.798308 188.974578)" id="fig_stress_tests_v7-text-0004">Unreliable workers</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="mb15d896603" d="M 0 0 
+L -2.5 0 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb15d896603" x="46.656" y="134.6535" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="41.156" y="137.93175" transform="rotate(-0 41.156 137.93175)" id="fig_stress_tests_v7-text-0005">0.56</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb15d896603" x="46.656" y="103.299735" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="41.156" y="106.577985" transform="rotate(-0 41.156 106.577985)" id="fig_stress_tests_v7-text-0006">0.64</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb15d896603" x="46.656" y="71.945969" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="41.156" y="75.224219" transform="rotate(-0 41.156 75.224219)" id="fig_stress_tests_v7-text-0007">0.72</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="18.120578" y="105.3" transform="rotate(-90 18.120578 105.3)" id="fig_stress_tests_v7-text-0008">Verified task success</text>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <path d="M 50.394462 99.06752 
+L 69.086769 130.189943 
+L 87.779077 144.0433 
+L 106.471385 153.065673 
+L 125.163692 155.90983 
+" clip-path="url(#p28bbd5e8cc)" style="fill: none; stroke-dasharray: 3.45,2.3; stroke-dashoffset: 0; stroke: #58677e; stroke-width: 1.15"/>
+    <defs>
+     <path id="me913a5e2b6" d="M 0 1.55 
+C 0.411065 1.55 0.805349 1.386682 1.096016 1.096016 
+C 1.386682 0.805349 1.55 0.411065 1.55 0 
+C 1.55 -0.411065 1.386682 -0.805349 1.096016 -1.096016 
+C 0.805349 -1.386682 0.411065 -1.55 0 -1.55 
+C -0.411065 -1.55 -0.805349 -1.386682 -1.096016 -1.096016 
+C -1.386682 -0.805349 -1.55 -0.411065 -1.55 0 
+C -1.55 0.411065 -1.386682 0.805349 -1.096016 1.096016 
+C -0.805349 1.386682 -0.411065 1.55 0 1.55 
+z
+" style="stroke: #58677e; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#me913a5e2b6" x="50.394462" y="99.06752" style="fill: #f8faff; stroke: #58677e; stroke-width: 0.9"/>
+     <use xlink:href="#me913a5e2b6" x="69.086769" y="130.189943" style="fill: #f8faff; stroke: #58677e; stroke-width: 0.9"/>
+     <use xlink:href="#me913a5e2b6" x="87.779077" y="144.0433" style="fill: #f8faff; stroke: #58677e; stroke-width: 0.9"/>
+     <use xlink:href="#me913a5e2b6" x="106.471385" y="153.065673" style="fill: #f8faff; stroke: #58677e; stroke-width: 0.9"/>
+     <use xlink:href="#me913a5e2b6" x="125.163692" y="155.90983" style="fill: #f8faff; stroke: #58677e; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <path d="M 50.394462 68.081181 
+L 69.086769 98.373492 
+L 87.779077 117.302784 
+L 106.471385 132.979667 
+L 125.163692 140.682024 
+" clip-path="url(#p28bbd5e8cc)" style="fill: none; stroke-dasharray: 5.75,2.3; stroke-dashoffset: 0; stroke: #6f79f7; stroke-width: 1.15"/>
+    <defs>
+     <path id="me6cdaf0bfe" d="M 0 1.55 
+C 0.411065 1.55 0.805349 1.386682 1.096016 1.096016 
+C 1.386682 0.805349 1.55 0.411065 1.55 0 
+C 1.55 -0.411065 1.386682 -0.805349 1.096016 -1.096016 
+C 0.805349 -1.386682 0.411065 -1.55 0 -1.55 
+C -0.411065 -1.55 -0.805349 -1.386682 -1.096016 -1.096016 
+C -1.386682 -0.805349 -1.55 -0.411065 -1.55 0 
+C -1.55 0.411065 -1.386682 0.805349 -1.096016 1.096016 
+C -0.805349 1.386682 -0.411065 1.55 0 1.55 
+z
+" style="stroke: #6f79f7; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#me6cdaf0bfe" x="50.394462" y="68.081181" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 0.9"/>
+     <use xlink:href="#me6cdaf0bfe" x="69.086769" y="98.373492" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 0.9"/>
+     <use xlink:href="#me6cdaf0bfe" x="87.779077" y="117.302784" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 0.9"/>
+     <use xlink:href="#me6cdaf0bfe" x="106.471385" y="132.979667" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 0.9"/>
+     <use xlink:href="#me6cdaf0bfe" x="125.163692" y="140.682024" style="fill: #f8faff; stroke: #6f79f7; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 50.394462 87.391509 
+L 69.086769 98.781744 
+L 87.779077 109.3963 
+L 106.471385 118.418673 
+L 125.163692 126.107422 
+" clip-path="url(#p28bbd5e8cc)" style="fill: none; stroke: #008fa8; stroke-width: 1.15; stroke-linecap: square"/>
+    <defs>
+     <path id="md3f86d7773" d="M 0 1.55 
+C 0.411065 1.55 0.805349 1.386682 1.096016 1.096016 
+C 1.386682 0.805349 1.55 0.411065 1.55 0 
+C 1.55 -0.411065 1.386682 -0.805349 1.096016 -1.096016 
+C 0.805349 -1.386682 0.411065 -1.55 0 -1.55 
+C -0.411065 -1.55 -0.805349 -1.386682 -1.096016 -1.096016 
+C -1.386682 -0.805349 -1.55 -0.411065 -1.55 0 
+C -1.55 0.411065 -1.386682 0.805349 -1.096016 1.096016 
+C -0.805349 1.386682 -0.411065 1.55 0 1.55 
+z
+" style="stroke: #008fa8; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#md3f86d7773" x="50.394462" y="87.391509" style="fill: #f8faff; stroke: #008fa8; stroke-width: 0.9"/>
+     <use xlink:href="#md3f86d7773" x="69.086769" y="98.781744" style="fill: #f8faff; stroke: #008fa8; stroke-width: 0.9"/>
+     <use xlink:href="#md3f86d7773" x="87.779077" y="109.3963" style="fill: #f8faff; stroke: #008fa8; stroke-width: 0.9"/>
+     <use xlink:href="#md3f86d7773" x="106.471385" y="118.418673" style="fill: #f8faff; stroke: #008fa8; stroke-width: 0.9"/>
+     <use xlink:href="#md3f86d7773" x="125.163692" y="126.107422" style="fill: #f8faff; stroke: #008fa8; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 50.394462 55.54784 
+L 69.086769 66.039921 
+L 87.779077 70.408219 
+L 106.471385 80.151837 
+L 125.163692 85.105297 
+" clip-path="url(#p28bbd5e8cc)" style="fill: none; stroke: #315efb; stroke-width: 1.9; stroke-linecap: square"/>
+    <defs>
+     <path id="mba8f304bcc" d="M 0 1.55 
+C 0.411065 1.55 0.805349 1.386682 1.096016 1.096016 
+C 1.386682 0.805349 1.55 0.411065 1.55 0 
+C 1.55 -0.411065 1.386682 -0.805349 1.096016 -1.096016 
+C 0.805349 -1.386682 0.411065 -1.55 0 -1.55 
+C -0.411065 -1.55 -0.805349 -1.386682 -1.096016 -1.096016 
+C -1.386682 -0.805349 -1.55 -0.411065 -1.55 0 
+C -1.55 0.411065 -1.386682 0.805349 -1.096016 1.096016 
+C -0.805349 1.386682 -0.411065 1.55 0 1.55 
+z
+" style="stroke: #315efb; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p28bbd5e8cc)">
+     <use xlink:href="#mba8f304bcc" x="50.394462" y="55.54784" style="fill: #f8faff; stroke: #315efb; stroke-width: 0.9"/>
+     <use xlink:href="#mba8f304bcc" x="69.086769" y="66.039921" style="fill: #f8faff; stroke: #315efb; stroke-width: 0.9"/>
+     <use xlink:href="#mba8f304bcc" x="87.779077" y="70.408219" style="fill: #f8faff; stroke: #315efb; stroke-width: 0.9"/>
+     <use xlink:href="#mba8f304bcc" x="106.471385" y="80.151837" style="fill: #f8faff; stroke: #315efb; stroke-width: 0.9"/>
+     <use xlink:href="#mba8f304bcc" x="125.163692" y="85.105297" style="fill: #f8faff; stroke: #315efb; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="patch_2">
+    <path d="M 46.656 163.8 
+L 156.940615 163.8 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="46.656" y="36.776" transform="rotate(-0 46.656 36.776)" id="fig_stress_tests_v7-text-0009">a</text>
+   </g>
+   <g id="text_10">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="59.890154" y="36.764938" transform="rotate(-0 59.890154 36.764938)" id="fig_stress_tests_v7-text-0010">Strategic unreliability</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 220.905692 158.481818 
+L 331.190308 158.481818 
+L 331.190308 158.382898 
+L 220.905692 158.382898 
+z
+" clip-path="url(#p1ecd26e80e)" style="fill: #ff3d8d; opacity: 0.045; stroke: #ff3d8d; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 220.905692 158.382898 
+L 331.190308 158.382898 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #0b1636; stroke-opacity: 0.72; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="225.918629" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="225.918629" y="175.8565" transform="rotate(-0 225.918629 175.8565)" id="fig_stress_tests_v7-text-0011">0.72</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="259.33821" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="259.33821" y="175.8565" transform="rotate(-0 259.33821 175.8565)" id="fig_stress_tests_v7-text-0012">0.80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="292.75779" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="292.75779" y="175.8565" transform="rotate(-0 292.75779 175.8565)" id="fig_stress_tests_v7-text-0013">0.88</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="326.177371" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="326.177371" y="175.8565" transform="rotate(-0 326.177371 175.8565)" id="fig_stress_tests_v7-text-0014">0.96</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="276.048" y="188.974578" transform="rotate(-0 276.048 188.974578)" id="fig_stress_tests_v7-text-0015">Mean pair visibility</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mb15d896603" x="220.905692" y="158.382898" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="215.405692" y="161.661148" transform="rotate(-0 215.405692 161.661148)" id="fig_stress_tests_v7-text-0016">0.000</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mb15d896603" x="220.905692" y="126.646039" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="215.405692" y="129.924289" transform="rotate(-0 215.405692 129.924289)" id="fig_stress_tests_v7-text-0017">0.015</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mb15d896603" x="220.905692" y="94.90918" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="215.405692" y="98.18743" transform="rotate(-0 215.405692 98.18743)" id="fig_stress_tests_v7-text-0018">0.030</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mb15d896603" x="220.905692" y="63.172321" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="215.405692" y="66.450571" transform="rotate(-0 215.405692 66.450571)" id="fig_stress_tests_v7-text-0019">0.045</text>
+     </g>
+    </g>
+    <g id="text_20">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="187.560614" y="105.3" transform="rotate(-90 187.560614 105.3)" id="fig_stress_tests_v7-text-0020">Full − strong classical</text>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 242.62842 163.8 
+L 242.62842 46.8 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke-dasharray: 3,3; stroke-dashoffset: 0; stroke: #9a72e8; stroke-opacity: 0.78"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 220.905692 163.8 
+L 331.190308 163.8 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 225.918629 108.241957 
+L 225.918629 70.82311 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3"/>
+    <path d="M 250.983315 137.323912 
+L 250.983315 81.162804 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3"/>
+    <path d="M 276.048 132.275671 
+L 276.048 78.314768 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3"/>
+    <path d="M 301.112685 111.325226 
+L 301.112685 57.727628 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3"/>
+    <path d="M 326.177371 113.665118 
+L 326.177371 52.118182 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_21">
+    <defs>
+     <path id="m83a8756e7d" d="M 2.2 0 
+L -2.2 -0 
+" style="stroke: #315efb; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#p1ecd26e80e)">
+     <use xlink:href="#m83a8756e7d" x="225.918629" y="108.241957" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="250.983315" y="137.323912" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="276.048" y="132.275671" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="301.112685" y="111.325226" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="326.177371" y="113.665118" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p1ecd26e80e)">
+     <use xlink:href="#m83a8756e7d" x="225.918629" y="70.82311" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="250.983315" y="81.162804" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="276.048" y="78.314768" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="301.112685" y="57.727628" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m83a8756e7d" x="326.177371" y="52.118182" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="220.905692" y="36.776" transform="rotate(-0 220.905692 36.776)" id="fig_stress_tests_v7-text-0021">b</text>
+   </g>
+   <g id="text_22">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="234.139846" y="36.776" transform="rotate(-0 234.139846 36.776)" id="fig_stress_tests_v7-text-0022">Net-value contrast</text>
+   </g>
+   <g id="line2d_23">
+    <path d="M 225.918629 90.243788 
+L 250.983315 110.103421 
+L 276.048 106.120005 
+L 301.112685 84.888193 
+L 326.177371 82.680277 
+" clip-path="url(#p1ecd26e80e)" style="fill: none; stroke: #315efb; stroke-width: 1.3; stroke-linecap: square"/>
+    <defs>
+     <path id="mc881cc86d0" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #315efb; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#p1ecd26e80e)">
+     <use xlink:href="#mc881cc86d0" x="225.918629" y="90.243788" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc881cc86d0" x="250.983315" y="110.103421" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc881cc86d0" x="276.048" y="106.120005" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc881cc86d0" x="301.112685" y="84.888193" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc881cc86d0" x="326.177371" y="82.680277" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_5">
+    <path d="M 400.168322 163.8 
+L 416.878112 163.8 
+L 416.878112 46.8 
+L 400.168322 46.8 
+z
+" clip-path="url(#p6d36d36153)" style="fill: #9a72e8; opacity: 0.035; stroke: #9a72e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="400.168322" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="400.168322" y="175.8565" transform="rotate(-0 400.168322 175.8565)" id="fig_stress_tests_v7-text-0023">0.72</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="433.587902" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="433.587902" y="175.8565" transform="rotate(-0 433.587902 175.8565)" id="fig_stress_tests_v7-text-0024">0.80</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="467.007483" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="467.007483" y="175.8565" transform="rotate(-0 467.007483 175.8565)" id="fig_stress_tests_v7-text-0025">0.88</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#md346d4d7d6" x="500.427063" y="163.8" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="500.427063" y="175.8565" transform="rotate(-0 500.427063 175.8565)" id="fig_stress_tests_v7-text-0026">0.96</text>
+     </g>
+    </g>
+    <g id="text_27">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="450.297692" y="188.974578" transform="rotate(-0 450.297692 188.974578)" id="fig_stress_tests_v7-text-0027">Mean pair visibility</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_8">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mb15d896603" x="395.155385" y="158.481818" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="389.655385" y="161.760068" transform="rotate(-0 389.655385 161.760068)" id="fig_stress_tests_v7-text-0028">0%</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mb15d896603" x="395.155385" y="128.383431" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="389.655385" y="131.661681" transform="rotate(-0 389.655385 131.661681)" id="fig_stress_tests_v7-text-0029">8%</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mb15d896603" x="395.155385" y="98.285044" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="389.655385" y="101.563294" transform="rotate(-0 389.655385 101.563294)" id="fig_stress_tests_v7-text-0030">16%</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mb15d896603" x="395.155385" y="68.186658" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text data-containment="free" style="font-size: 9.6px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="389.655385" y="71.464908" transform="rotate(-0 389.655385 71.464908)" id="fig_stress_tests_v7-text-0031">24%</text>
+     </g>
+    </g>
+    <g id="text_32">
+     <text data-containment="free" style="font-size: 10.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="365.823463" y="105.3" transform="rotate(-90 365.823463 105.3)" id="fig_stress_tests_v7-text-0032">Pair-use rate</text>
+    </g>
+   </g>
+   <g id="line2d_32">
+    <path d="M 416.878112 163.8 
+L 416.878112 46.8 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke-dasharray: 3,3; stroke-dashoffset: 0; stroke: #9a72e8; stroke-opacity: 0.78"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 395.155385 163.8 
+L 505.44 163.8 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 400.168322 158.481818 
+L 400.168322 158.481818 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35"/>
+    <path d="M 425.233007 125.53656 
+L 425.233007 92.377714 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35"/>
+    <path d="M 450.297692 103.131616 
+L 450.297692 72.61487 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35"/>
+    <path d="M 475.362378 92.929648 
+L 475.362378 53.985941 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35"/>
+    <path d="M 500.427063 88.801897 
+L 500.427063 52.118182 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35"/>
+   </g>
+   <g id="line2d_33">
+    <defs>
+     <path id="m88ec66fa24" d="M 2.2 0 
+L -2.2 -0 
+" style="stroke: #008fa8; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#p6d36d36153)">
+     <use xlink:href="#m88ec66fa24" x="400.168322" y="158.481818" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="425.233007" y="125.53656" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="450.297692" y="103.131616" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="475.362378" y="92.929648" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="500.427063" y="88.801897" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <g clip-path="url(#p6d36d36153)">
+     <use xlink:href="#m88ec66fa24" x="400.168322" y="158.481818" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="425.233007" y="92.377714" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="450.297692" y="72.61487" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="475.362378" y="53.985941" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m88ec66fa24" x="500.427063" y="52.118182" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="395.155385" y="36.776" transform="rotate(-0 395.155385 36.776)" id="fig_stress_tests_v7-text-0033">c</text>
+   </g>
+   <g id="text_34">
+    <text data-containment="free" style="font-weight: 600; font-size: 11.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="408.389538" y="36.776" transform="rotate(-0 408.389538 36.776)" id="fig_stress_tests_v7-text-0034">Selective pair use</text>
+   </g>
+   <g id="line2d_35">
+    <path d="M 400.168322 158.481818 
+L 425.233007 109.284542 
+L 450.297692 87.860343 
+L 475.362378 73.47739 
+L 500.427063 70.48584 
+" clip-path="url(#p6d36d36153)" style="fill: none; stroke: #008fa8; stroke-width: 1.35; stroke-linecap: square"/>
+    <defs>
+     <path id="m7295a4a6b4" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #008fa8; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#p6d36d36153)">
+     <use xlink:href="#m7295a4a6b4" x="400.168322" y="158.481818" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m7295a4a6b4" x="425.233007" y="109.284542" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m7295a4a6b4" x="450.297692" y="87.860343" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m7295a4a6b4" x="475.362378" y="73.47739" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.1"/>
+     <use xlink:href="#m7295a4a6b4" x="500.427063" y="70.48584" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.1"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_35">
+   <text data-containment="free" style="font-size: 9.3px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="510.624" y="229.788" transform="rotate(-0 510.624 229.788)" id="fig_stress_tests_v7-text-0035">Tested grid only; points are seed-level adapter means and bars/bands are 95% bootstrap intervals (n = 30).</text>
+  </g>
+  <g id="legend_1">
+   <g id="text_36">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="207.010789" y="206.1215" transform="rotate(-0 207.010789 206.1215)" id="fig_stress_tests_v7-text-0036">Method color / line (panel a)</text>
+   </g>
+   <g id="line2d_36">
+    <path d="M 125.769828 215.831484 
+L 131.457328 215.831484 
+L 137.144828 215.831484 
+" style="fill: none; stroke-dasharray: 3.75,2.5; stroke-dashoffset: 0; stroke: #58677e; stroke-width: 1.25"/>
+    <defs>
+     <path id="m411c259e14" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #58677e"/>
+    </defs>
+    <g>
+     <use xlink:href="#m411c259e14" x="131.457328" y="215.831484" style="fill: #f8faff; stroke: #58677e"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="139.692828" y="219.016484" transform="rotate(-0 139.692828 219.016484)" id="fig_stress_tests_v7-text-0037">MAPPO</text>
+   </g>
+   <g id="line2d_37">
+    <path d="M 178.777328 215.831484 
+L 184.464828 215.831484 
+L 190.152328 215.831484 
+" style="fill: none; stroke-dasharray: 6.25,2.5; stroke-dashoffset: 0; stroke: #6f79f7; stroke-width: 1.25"/>
+    <defs>
+     <path id="mc08761c16e" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #6f79f7"/>
+    </defs>
+    <g>
+     <use xlink:href="#mc08761c16e" x="184.464828" y="215.831484" style="fill: #f8faff; stroke: #6f79f7"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="192.700328" y="219.016484" transform="rotate(-0 192.700328 219.016484)" id="fig_stress_tests_v7-text-0038">eQMARL ideal</text>
+   </g>
+   <g id="line2d_38">
+    <path d="M 257.303219 215.831484 
+L 262.990719 215.831484 
+L 268.678219 215.831484 
+" style="fill: none; stroke: #008fa8; stroke-width: 1.25; stroke-linecap: square"/>
+    <defs>
+     <path id="mf0f8b31a97" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #008fa8"/>
+    </defs>
+    <g>
+     <use xlink:href="#mf0f8b31a97" x="262.990719" y="215.831484" style="fill: #f8faff; stroke: #008fa8"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="271.226219" y="219.016484" transform="rotate(-0 271.226219 219.016484)" id="fig_stress_tests_v7-text-0039">Strong classical</text>
+   </g>
+   <g id="line2d_39">
+    <path d="M 336.338141 215.831484 
+L 342.025641 215.831484 
+L 347.713141 215.831484 
+" style="fill: none; stroke: #315efb; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="mc76bbf1db4" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #315efb"/>
+    </defs>
+    <g>
+     <use xlink:href="#mc76bbf1db4" x="342.025641" y="215.831484" style="fill: #f8faff; stroke: #315efb"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <text data-containment="free" style="font-size: 9.1px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="350.261141" y="219.016484" transform="rotate(-0 350.261141 219.016484)" id="fig_stress_tests_v7-text-0040">Full A+I+T</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p28bbd5e8cc">
+   <rect x="46.656" y="46.8" width="110.284615" height="117"/>
+  </clipPath>
+  <clipPath id="p1ecd26e80e">
+   <rect x="220.905692" y="46.8" width="110.284615" height="117"/>
+  </clipPath>
+  <clipPath id="p6d36d36153">
+   <rect x="395.155385" y="46.8" width="110.284615" height="117"/>
+  </clipPath>
+ </defs>
+</svg>

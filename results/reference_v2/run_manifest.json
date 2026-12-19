@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-08-25T17:00:01.020158+00:00",
+  "evidence_scope": "synthetic paired-seed simulations with exact probability models; no human participants, field data, QPU, or physical quantum network",
+  "excluded_seeds": [],
+  "experiment_id": "qcotrust_neurips2026_adoption_v2",
+  "n_learning_rows": 14400,
+  "n_seed_rows": 7560,
+  "n_seeds": 30,
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+  "python": "3.12.13",
+  "suites": [
+    "fidelity_stress",
+    "primary",
+    "roles",
+    "trust_stress"
+  ],
+  "wall_seconds": 1277.0185875069983
+}

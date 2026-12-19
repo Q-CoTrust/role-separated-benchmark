@@ -1,0 +1,10 @@
+# Keep the archived file bytes identical on every checkout.
+results/** -text
+figures/** -text
+src/** -text
+configs/** -text
+tests/** -text
+scripts/** -text
+requirements.txt -text
+*.png binary
+*.pdf binary

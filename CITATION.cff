@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the original paper and the exact code release used. Workshop record https://openreview.net/forum?id=meGaGboi1G"
+title: "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark — Camera-Ready Replication"
+type: software
+version: 0.4.0
+authors:
+  - family-names: Zhang
+    given-names: Luyao
+    affiliation: Duke Kunshan University
+license: MIT

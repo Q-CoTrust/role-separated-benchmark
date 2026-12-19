@@ -1,0 +1,122 @@
+[
+  {
+    "adapter": "global_team",
+    "method": "trust_classical",
+    "max_abs_difference": 3.384309499310234e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_a",
+    "max_abs_difference": 3.384309499310234e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_i",
+    "max_abs_difference": 3.384309499310234e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_t",
+    "max_abs_difference": 3.33333360913457e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_ai",
+    "max_abs_difference": 3.384309499310234e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_at",
+    "max_abs_difference": 4.484193572018569e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_it",
+    "max_abs_difference": 3.641298373935342e-11
+  },
+  {
+    "adapter": "global_team",
+    "method": "qcot_ait",
+    "max_abs_difference": 3.4906411094937084e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "trust_classical",
+    "max_abs_difference": 3.333339160249693e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_a",
+    "max_abs_difference": 3.333344711364816e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_i",
+    "max_abs_difference": 4.703504252745461e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_t",
+    "max_abs_difference": 3.333344711364816e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_ai",
+    "max_abs_difference": 4.703504252745461e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_at",
+    "max_abs_difference": 3.33333360913457e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_it",
+    "max_abs_difference": 4.927136476595706e-11
+  },
+  {
+    "adapter": "claim_verify",
+    "method": "qcot_ait",
+    "max_abs_difference": 3.33333360913457e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "trust_classical",
+    "max_abs_difference": 3.33333360913457e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_a",
+    "max_abs_difference": 3.33333360913457e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_i",
+    "max_abs_difference": 3.333339160249693e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_t",
+    "max_abs_difference": 3.333344711364816e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_ai",
+    "max_abs_difference": 3.333344711364816e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_at",
+    "max_abs_difference": 3.333344711364816e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_it",
+    "max_abs_difference": 3.3544111932570786e-11
+  },
+  {
+    "adapter": "public_response",
+    "method": "qcot_ait",
+    "max_abs_difference": 4.306244250074087e-11
+  }
+]

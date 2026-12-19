@@ -1,0 +1,32 @@
+{
+  "R1": {
+    "analysis": "summary.csv and paired_contrasts.csv",
+    "claim": "structural quantum-adoption boundary",
+    "source": "seed_metrics.csv suite=primary",
+    "status": "SYNTHETIC"
+  },
+  "R2": {
+    "analysis": "role_contrasts.csv",
+    "claim": "complete three-role factorial cube and conditional ablations",
+    "source": "seed_metrics.csv suite=roles",
+    "status": "SYNTHETIC"
+  },
+  "R3": {
+    "analysis": "summary.csv",
+    "claim": "robustness to unreliable agents",
+    "source": "seed_metrics.csv suite=trust_stress",
+    "status": "SYNTHETIC"
+  },
+  "R4": {
+    "analysis": "summary.csv",
+    "claim": "sensitivity to entanglement visibility",
+    "source": "seed_metrics.csv suite=fidelity_stress",
+    "status": "SYNTHETIC"
+  },
+  "R5": {
+    "analysis": "figure generation only",
+    "claim": "learning dynamics in one prespecified hard cell",
+    "source": "learning_curves.csv",
+    "status": "SYNTHETIC"
+  }
+}
