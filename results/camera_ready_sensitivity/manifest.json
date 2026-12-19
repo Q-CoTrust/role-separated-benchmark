@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-10-02T17:00:52.610066+00:00",
+  "evidence": "exploratory synthetic paired-seed sensitivity; no people or hardware",
+  "pair_prices": [
+    0.0,
+    0.01,
+    0.025,
+    0.055,
+    0.1,
+    0.2
+  ],
+  "review_prices": [
+    0.5,
+    0.95,
+    1.4
+  ],
+  "review_quality": [
+    0.5,
+    0.7,
+    0.85,
+    0.96,
+    1.0
+  ],
+  "n_seeds": 30,
+  "adapters": [
+    "global_team",
+    "claim_verify",
+    "public_response"
+  ],
+  "methods": [
+    "qcot_t",
+    "qcot_at",
+    "qcot_ait"
+  ],
+  "bootstrap_draws": 5000,
+  "budget": {
+    "train": 120,
+    "evaluation": 80,
+    "horizon": 12
+  },
+  "n_unique_runs": 3240,
+  "n_new_runs": 2970,
+  "n_output_rows": 6210,
+  "wall_seconds": 171.3969830529968,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "original_seed_sha256": "bc24c59ead79b797f952c16c80384de735f8cc7c2007fe064bd170a2ee36e436",
+  "script_sha256": "4a04939baacf42c2f7bff080b01c9bc15511a689a23bab433ca9bd76f071316d",
+  "excluded_seeds": []
+}

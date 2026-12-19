@@ -1,0 +1,13 @@
+# Keep the archived file bytes identical on every checkout.
+results/** -text
+figures/** -text
+src/** -text
+configs/** -text
+tests/** -text
+scripts/** -text
+requirements.txt -text
+FROZEN.sha256 text eol=lf
+docs/TABLES.sha256 text eol=lf
+Makefile text eol=lf
+*.png binary
+*.pdf binary

@@ -1,0 +1,17 @@
+{
+  "experiment_id": "qcotrust_smoke_v2",
+  "seeds": [0],
+  "train_episodes": 3,
+  "eval_episodes": 2,
+  "horizon": 4,
+  "adapters": ["global_team"],
+  "information_levels": ["pooled", "local"],
+  "payoff_levels": ["separable", "high_order"],
+  "communication_levels": ["one_bit", "restricted"],
+  "primary_methods": ["rule_based", "mappo", "eqmarl_style", "trust_jmarl", "trust_classical", "qcot_ait", "central_oracle"],
+  "role_methods": ["trust_classical", "qcot_a", "qcot_i", "qcot_t", "qcot_ai", "qcot_at", "qcot_it", "qcot_ait"],
+  "stress_methods": ["mappo", "eqmarl_style", "trust_classical", "qcot_ait"],
+  "unreliable_fractions": [0.2],
+  "visibility_centers": [0.9],
+  "output_dir": "/tmp/qcotrust-smoke-v2-results"
+}

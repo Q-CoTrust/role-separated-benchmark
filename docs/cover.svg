@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<title>What changes with equal oversight?</title>
+<desc>Table 2 and the combined baseline. The full team gains 0.07649 against the basic team. With equal oversight, its estimate falls to minus 0.00315 and the 95% interval crosses zero.</desc>
+<defs><linearGradient id="gradient"><stop stop-color="#64f1ee"/><stop offset="1" stop-color="#bf9cff"/></linearGradient></defs>
+<style>text{font-family:Arial,sans-serif;fill:#f1f6ff}.a{font-size:18px;fill:#bdcfe1}.b{font-size:18px;font-weight:bold;fill:#bed4f4;letter-spacing:1px}.serif{font-family:Georgia,'Times New Roman',serif;font-size:62px;letter-spacing:-2px}.axis{font-family:monospace;font-size:17px;fill:#b4c9e8}.t{fill:url(#gradient);font-style:italic}.n{font-size:20px;font-weight:bold}</style>
+<rect width="100%" height="100%" rx="18" fill="#07122b"/>
+<text x="42" y="63" class="b" text-anchor="start" >CAMERA-READY  /  REPLICATION</text>
+<text x="42" y="162" class="serif" text-anchor="start" >What changes</text>
+<text x="42" y="229" class="serif t" text-anchor="start" >with equal</text>
+<text x="42" y="296" class="serif" text-anchor="start" >oversight?</text>
+<text x="42" y="366" class="a" text-anchor="start" >30 paired seeds  ·  Synthetic benchmark</text>
+<text x="42" y="397" class="a" text-anchor="start" >22 sensitivity settings</text>
+<path d="M484 60 L484 420" stroke="#344762" stroke-width="1"/>
+<text x="534" y="77" class="n" text-anchor="start" >Net utility difference</text>
+<text x="534" y="104" class="a" text-anchor="start" >Mean and pointwise 95% interval</text>
+<path d="M534.0 168 L534.0 229" stroke="#263658" stroke-width="1"/>
+<path d="M534.0 276 L534.0 339" stroke="#263658" stroke-width="1"/>
+<text x="534.0" y="367" class="axis" text-anchor="middle" >−0.02</text>
+<path d="M602.333 168 L602.333 229" stroke="#9eafd3" stroke-width="1.45"/>
+<path d="M602.333 276 L602.333 339" stroke="#9eafd3" stroke-width="1.45"/>
+<text x="602.333" y="367" class="axis" text-anchor="middle" >0</text>
+<path d="M739.0 168 L739.0 229" stroke="#263658" stroke-width="1"/>
+<path d="M739.0 276 L739.0 339" stroke="#263658" stroke-width="1"/>
+<text x="739.0" y="367" class="axis" text-anchor="middle" >+0.04</text>
+<path d="M875.667 168 L875.667 229" stroke="#263658" stroke-width="1"/>
+<path d="M875.667 276 L875.667 339" stroke="#263658" stroke-width="1"/>
+<text x="875.667" y="367" class="axis" text-anchor="middle" >+0.08</text>
+<text x="534" y="152" class="n" text-anchor="start" >Full vs. basic</text>
+<text x="944" y="152" class="n" text-anchor="end" style="fill:#6be5ed">+0.07649</text>
+<path d="M534 191 L944 191" stroke="#3a5175" stroke-width="1"/>
+<path d="M840.123 191 L886.195 191" stroke="#6be5ed" stroke-width="4"/>
+<path d="M840.123 183 L840.123 199" stroke="#6be5ed" stroke-width="2"/>
+<path d="M886.195 183 L886.195 199" stroke="#6be5ed" stroke-width="2"/>
+<circle cx="863.682" cy="191" r="7.5" fill="#6be5ed" stroke="#092044" stroke-width="2"/>
+<text x="534" y="263" class="n" text-anchor="start" >Equal oversight</text>
+<text x="944" y="263" class="n" text-anchor="end" style="fill:#c6abff">−0.00315</text>
+<path d="M534 302 L944 302" stroke="#3a5175" stroke-width="1"/>
+<path d="M573.197 302 L611.247 302" stroke="#c6abff" stroke-width="4"/>
+<path d="M573.197 294 L573.197 310" stroke="#c6abff" stroke-width="2"/>
+<path d="M611.247 294 L611.247 310" stroke="#c6abff" stroke-width="2"/>
+<circle cx="591.587" cy="302" r="7.5" fill="#c6abff" stroke="#092044" stroke-width="2"/>
+<text x="534" y="409" class="a" text-anchor="start" >Positive values favor the full team.</text>
+</svg>

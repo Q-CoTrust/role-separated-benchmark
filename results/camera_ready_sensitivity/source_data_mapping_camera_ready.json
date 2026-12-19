@@ -1,0 +1,27 @@
+{
+  "evidence": "exploratory retrained synthetic trajectories; no exclusions",
+  "estimand": "paired net-utility difference; adapter average within seed; 30 independent seed units",
+  "uncertainty": "95% percentile bootstrap, 5000 deterministic draws; intervals are pointwise, not simultaneous",
+  "sources": {
+    "results/reference_v2/seed_metrics.csv": "bc24c59ead79b797f952c16c80384de735f8cc7c2007fe064bd170a2ee36e436",
+    "results/camera_ready_sensitivity/summary.csv": "a54c6d65555d42c860b1558c84ccf234f6efe35b8519c39fd993750ae8b9f359",
+    "scripts/build_camera_ready_evidence.py": "43047f8b79c9a3e8b6821b39a35865ff3180356231a1ca119ee91e05814759c9"
+  },
+  "panel_A": "cost_grid, all adapters, net_utility, contrast 111-001; q=.96",
+  "panel_B": "review_quality, all adapters, net_utility, contrasts 111-001 and 111-101; pair=.055, review=.95",
+  "comparability": "All methods retrained with identical budgets; shared exogenous trajectories, distinct deterministic policy RNGs. Lines connect tested settings and do not establish continuous thresholds.",
+  "qa": {
+    "no_missing_settings": true,
+    "all_seed_counts_30": true,
+    "zero_reference": true,
+    "normalized_units": true,
+    "redundant_markers": true,
+    "svg_live_text": true,
+    "final_page_review": "PASS: all rendered figures reviewed; zero PDF geometry findings in intended and independent builds."
+  },
+  "postprocessing": {
+    "script": "scripts/classify_camera_ready_vectors.py",
+    "sha256": "0f09c03784a9cc60de77f03e78943e72de608facdbedb19e46962bf806cdd48b",
+    "scope": "Stable SVG text identities and explicit containment; no numeric values or plotted geometry changed."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "experiment_id": "qcotrust_k3_robot_pilot_v1",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
+  "missions_per_seed": 20000,
+  "visibility_centers": [0.90, 0.94, 0.96, 0.98, 1.00],
+  "task_value": 2.0,
+  "risk_flag": 1,
+  "failure_penalty_multiplier": 0.70,
+  "main_benchmark_config": "configs/paper_v2.json",
+  "protocol": {
+    "graph": "K3",
+    "players": 2,
+    "start_distribution": "independent_uniform_including_same_vertex",
+    "moves": 1,
+    "waiting_allowed": false,
+    "meeting_on_edge_allowed": false,
+    "same_start_check": "check_later",
+    "decision_time_communication": "none",
+    "classical_action": "lower_or_higher_labelled_neighbour",
+    "quantum_state": "Bell_Phi_plus",
+    "measurement_angles_radians": [0.0, 1.0471975511965976, 2.0943951023931953]
+  },
+  "evidence_scope": "synthetic finite-pair-stock pilot with exact expected rendezvous scoring; no robot, QPU, communication network, or human participant"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "What changes with equal oversight?",
+  "description": "Full versus basic and full versus matched oversight. The second interval includes zero.",
+  "files": [
+    "docs/cover.svg",
+    "docs/mobile.svg"
+  ],
+  "source": "results/camera_ready_sensitivity/matched_role_contrasts.csv",
+  "filter": {
+    "adapter": "all",
+    "contrast": [
+      "111--000",
+      "111--001"
+    ]
+  },
+  "graphic": "Paired mean differences with pointwise 95% bootstrap intervals and a vertical zero line.",
+  "palette": {
+    "background": "#07122b",
+    "basic": "#6be5ed",
+    "matched": "#c6abff"
+  },
+  "unit": "net utility difference per task",
+  "sampling_unit": "30 paired seeds, averaged over three adapters within each seed",
+  "evidence_status": "SYNTHETIC",
+  "interval": "5000 bootstrap draws, pointwise",
+  "claim_boundary": "A simulated team comparison with different review rights does not isolate the value of entanglement.",
+  "generator": "python scripts/draw_cover.py",
+  "data_revision": "sha256:b5a8835c4276f12d6e111e4e47363634e3970e664930908d5cfb8f4a0b920787"
+}

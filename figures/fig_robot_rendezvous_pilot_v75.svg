@@ -1,0 +1,1101 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="403.2pt" viewBox="0 0 518.4 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-02T11:34:34.309552</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 518.4 403.2 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #f8faff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 66.747955 77.17248 
+Q 77.21468 77.17248 86.563372 77.17248 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #d9e2f2; stroke-linecap: round"/>
+    <path d="M 83.363372 75.57248 
+L 86.563372 77.17248 
+L 83.363372 78.77248 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 101.19168 76.624128 
+C 102.51425 76.624128 103.782829 76.248572 104.718027 75.580172 
+C 105.653225 74.911772 106.178688 74.0051 106.178688 73.05984 
+C 106.178688 72.11458 105.653225 71.207908 104.718027 70.539508 
+C 103.782829 69.871108 102.51425 69.495552 101.19168 69.495552 
+C 99.86911 69.495552 98.600531 69.871108 97.665333 70.539508 
+C 96.730135 71.207908 96.204672 72.11458 96.204672 73.05984 
+C 96.204672 74.0051 96.730135 74.911772 97.665333 75.580172 
+C 98.600531 76.248572 99.86911 76.624128 101.19168 76.624128 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 120.37248 76.624128 
+C 121.69505 76.624128 122.963629 76.248572 123.898827 75.580172 
+C 124.834025 74.911772 125.359488 74.0051 125.359488 73.05984 
+C 125.359488 72.11458 124.834025 71.207908 123.898827 70.539508 
+C 122.963629 69.871108 121.69505 69.495552 120.37248 69.495552 
+C 119.04991 69.495552 117.781331 69.871108 116.846133 70.539508 
+C 115.910935 71.207908 115.385472 72.11458 115.385472 73.05984 
+C 115.385472 74.0051 115.910935 74.911772 116.846133 75.580172 
+C 117.781331 76.248572 119.04991 76.624128 120.37248 76.624128 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 121.33152 73.05984 
+C 121.33152 71.606078 120.219306 70.210371 118.241661 69.182406 
+C 116.264016 68.154441 113.578892 67.57632 110.78208 67.57632 
+C 107.985268 67.57632 105.300144 68.154441 103.322499 69.182406 
+C 101.344854 70.210371 100.23264 71.606078 100.23264 73.05984 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #6f79f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 100.23264 73.05984 
+C 100.23264 74.513602 101.344854 75.909309 103.322499 76.937274 
+C 105.300144 77.965239 107.985268 78.54336 110.78208 78.54336 
+C 113.578892 78.54336 116.264016 77.965239 118.241661 76.937274 
+C 120.219306 75.909309 121.33152 74.513602 121.33152 73.05984 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #6f79f7; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 103.10976 158.0544 
+L 177.91488 158.0544 
+L 140.51232 110.0736 
+L 103.10976 158.0544 
+z
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #d9e2f2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 118.05022 141.662203 
+Q 128.900017 131.989391 134.406918 119.876457 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #315efb; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 131.626005 122.12735 
+L 134.406918 119.876457 
+L 134.539085 123.451723 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 161.127813 141.592294 
+Q 151.178893 131.780578 146.472891 119.937975 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #008fa8; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 146.167716 123.502644 
+L 146.472891 119.937975 
+L 149.141522 122.320916 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #008fa8; stroke: #008fa8; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 144.978429 136.355526 
+C 143.540142 135.327561 141.587325 134.74944 139.55328 134.74944 
+C 137.519235 134.74944 135.566418 135.327561 134.128131 136.355526 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #58677e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 147.691004 134.416809 
+C 145.533573 132.874861 142.604348 132.00768 139.55328 132.00768 
+C 136.502212 132.00768 133.572987 132.874861 131.415556 134.416809 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #58677e; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 139.55328 142.700544 
+C 139.960225 142.700544 140.350557 142.584988 140.63831 142.379327 
+C 140.926063 142.173665 141.087744 141.894689 141.087744 141.60384 
+C 141.087744 141.312991 140.926063 141.034015 140.63831 140.828353 
+C 140.350557 140.622692 139.960225 140.507136 139.55328 140.507136 
+C 139.146335 140.507136 138.756003 140.622692 138.46825 140.828353 
+C 138.180497 141.034015 138.018816 141.312991 138.018816 141.60384 
+C 138.018816 141.894689 138.180497 142.173665 138.46825 142.379327 
+C 138.756003 142.584988 139.146335 142.700544 139.55328 142.700544 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #58677e"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 43.64928 73.05984 
+L 58.03488 73.05984 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #6f79f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 43.64928 75.8016 
+L 55.15776 75.8016 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #008fa8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 43.64928 78.54336 
+L 52.28064 78.54336 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #58677e; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 103.10976 160.521984 
+C 104.025385 160.521984 104.903632 160.261984 105.551077 159.799245 
+C 106.198522 159.336507 106.562304 158.708811 106.562304 158.0544 
+C 106.562304 157.399989 106.198522 156.772293 105.551077 156.309555 
+C 104.903632 155.846816 104.025385 155.586816 103.10976 155.586816 
+C 102.194135 155.586816 101.315888 155.846816 100.668443 156.309555 
+C 100.020998 156.772293 99.657216 157.399989 99.657216 158.0544 
+C 99.657216 158.708811 100.020998 159.336507 100.668443 159.799245 
+C 101.315888 160.261984 102.194135 160.521984 103.10976 160.521984 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #58677e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 177.91488 160.521984 
+C 178.830505 160.521984 179.708752 160.261984 180.356197 159.799245 
+C 181.003642 159.336507 181.367424 158.708811 181.367424 158.0544 
+C 181.367424 157.399989 181.003642 156.772293 180.356197 156.309555 
+C 179.708752 155.846816 178.830505 155.586816 177.91488 155.586816 
+C 176.999255 155.586816 176.121008 155.846816 175.473563 156.309555 
+C 174.826118 156.772293 174.462336 157.399989 174.462336 158.0544 
+C 174.462336 158.708811 174.826118 159.336507 175.473563 159.799245 
+C 176.121008 160.261984 176.999255 160.521984 177.91488 160.521984 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #58677e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 140.51232 112.541184 
+C 141.427945 112.541184 142.306192 112.281184 142.953637 111.818445 
+C 143.601082 111.355707 143.964864 110.728011 143.964864 110.0736 
+C 143.964864 109.419189 143.601082 108.791493 142.953637 108.328755 
+C 142.306192 107.866016 141.427945 107.606016 140.51232 107.606016 
+C 139.596695 107.606016 138.718448 107.866016 138.071003 108.328755 
+C 137.423558 108.791493 137.059776 109.419189 137.059776 110.0736 
+C 137.059776 110.728011 137.423558 111.355707 138.071003 111.818445 
+C 138.718448 112.281184 139.596695 112.541184 140.51232 112.541184 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #58677e; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 129.00384 132.69312 
+L 150.10272 147.7728 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #ff3d8d; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text data-containment="free" style="font-weight: 600; font-size: 10.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="12.96" y="38.63016" transform="rotate(-0 12.96 38.63016)" id="fig_robot_rendezvous_pilot_v75-text-0001">a</text>
+   </g>
+   <g id="text_2">
+    <!-- Human-supervised $K_3$ pilot -->
+    <g style="fill: #0b1636" transform="translate(29.26368 38.57616)">
+     <text id="fig_robot_rendezvous_pilot_v75-text-0002" data-containment="free">
+      <tspan x="0" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">H</tspan>
+      <tspan x="8.399963" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">u</tspan>
+      <tspan x="14.403015" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">m</tspan>
+      <tspan x="23.396805" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">a</tspan>
+      <tspan x="28.795242" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">n</tspan>
+      <tspan x="34.798294" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">-</tspan>
+      <tspan x="38.393646" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">s</tspan>
+      <tspan x="42.593628" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">u</tspan>
+      <tspan x="48.59668" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">p</tspan>
+      <tspan x="54.599731" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">e</tspan>
+      <tspan x="59.393539" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">r</tspan>
+      <tspan x="64.187347" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">v</tspan>
+      <tspan x="69.585785" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">i</tspan>
+      <tspan x="72.587311" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">s</tspan>
+      <tspan x="76.787292" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">e</tspan>
+      <tspan x="81.5811" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">d</tspan>
+      <tspan x="87.584152" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636"> </tspan>
+      <tspan x="101.700478" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636"> </tspan>
+      <tspan x="104.399696" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">p</tspan>
+      <tspan x="110.402748" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">i</tspan>
+      <tspan x="113.404274" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">l</tspan>
+      <tspan x="116.4058" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">o</tspan>
+      <tspan x="121.804237" y="-0.234375" style="font-weight: 700; font-size: 10.8px; font-family: 'Nimbus Roman'; fill: #0b1636">t</tspan>
+      <tspan x="90.283371" y="-0.234375" style="font-style: italic; font-size: 10.8px; font-family: 'STIXGeneral'; fill: #0b1636">K</tspan>
+      <tspan x="97.453613" y="1.21875" style="font-size: 7.56px; font-family: 'STIXGeneral'; fill: #0b1636">3</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 40.77216 80.59968 
+L 61.87104 80.59968 
+L 61.87104 70.31808 
+L 40.77216 70.31808 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #edf2ff; stroke: #8250df; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; fill: #58677e" transform="translate(16.79616 104.223883)" id="fig_robot_rendezvous_pilot_v75-text-0003">human sets</text>
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; fill: #58677e" transform="translate(16.79616 113.747114)" id="fig_robot_rendezvous_pilot_v75-text-0004">value/risk gate</text>
+   </g>
+   <g id="text_4">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="120.37248" y="95.998603" transform="rotate(-0 120.37248 95.998603)" id="fig_robot_rendezvous_pilot_v75-text-0005">pre-shared pair</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 140.51232 114.323328 
+C 142.08923 114.323328 143.601767 113.87555 144.716811 113.078611 
+C 145.831855 112.281673 146.458368 111.200641 146.458368 110.0736 
+C 146.458368 108.946559 145.831855 107.865527 144.716811 107.068589 
+C 143.601767 106.27165 142.08923 105.823872 140.51232 105.823872 
+C 138.93541 105.823872 137.422873 106.27165 136.307829 107.068589 
+C 135.192785 107.865527 134.566272 108.946559 134.566272 110.0736 
+C 134.566272 111.200641 135.192785 112.281673 136.307829 113.078611 
+C 137.422873 113.87555 138.93541 114.323328 140.51232 114.323328 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #ff3d8d; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; fill: #0b1636" transform="translate(73.427222 175.553452)" id="fig_robot_rendezvous_pilot_v75-text-0006">one local move · no message</text>
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; fill: #0b1636" transform="translate(92.685503 186.837403)" id="fig_robot_rendezvous_pilot_v75-text-0007">audit after mission</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 32.1408 71.826048 
+C 33.46337 71.826048 34.731949 71.450492 35.667147 70.782092 
+C 36.602345 70.113692 37.127808 69.20702 37.127808 68.26176 
+C 37.127808 67.3165 36.602345 66.409828 35.667147 65.741428 
+C 34.731949 65.073028 33.46337 64.697472 32.1408 64.697472 
+C 30.81823 64.697472 29.549651 65.073028 28.614453 65.741428 
+C 27.679255 66.409828 27.153792 67.3165 27.153792 68.26176 
+C 27.153792 69.20702 27.679255 70.113692 28.614453 70.782092 
+C 29.549651 71.450492 30.81823 71.826048 32.1408 71.826048 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #8250df; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 41.60343 75.39636 
+C 40.896727 74.008636 39.609249 72.809434 37.916669 71.962384 
+C 36.224089 71.115335 34.207059 70.6608 32.1408 70.6608 
+C 30.074541 70.6608 28.057511 71.115335 26.364931 71.962384 
+C 24.672351 72.809434 23.384873 74.008636 22.67817 75.39636 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #8250df; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 140.51232 111.44448 
+C 141.021001 111.44448 141.508916 111.300035 141.868607 111.042959 
+C 142.228299 110.785882 142.4304 110.437162 142.4304 110.0736 
+C 142.4304 109.710038 142.228299 109.361318 141.868607 109.104241 
+C 141.508916 108.847165 141.021001 108.70272 140.51232 108.70272 
+C 140.003639 108.70272 139.515724 108.847165 139.156033 109.104241 
+C 138.796341 109.361318 138.59424 109.710038 138.59424 110.0736 
+C 138.59424 110.437162 138.796341 110.785882 139.156033 111.042959 
+C 139.515724 111.300035 140.003639 111.44448 140.51232 111.44448 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #ff3d8d"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 100.386086 152.433792 
+L 113.505754 152.433792 
+Q 116.958298 152.433792 116.958298 149.966208 
+L 116.958298 144.208512 
+Q 116.958298 141.740928 113.505754 141.740928 
+L 100.386086 141.740928 
+Q 96.933542 141.740928 96.933542 144.208512 
+L 96.933542 149.966208 
+Q 96.933542 152.433792 100.386086 152.433792 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 163.682726 152.433792 
+L 176.802394 152.433792 
+Q 180.254938 152.433792 180.254938 149.966208 
+L 180.254938 144.208512 
+Q 180.254938 141.740928 176.802394 141.740928 
+L 163.682726 141.740928 
+Q 160.230182 141.740928 160.230182 144.208512 
+L 160.230182 149.966208 
+Q 160.230182 152.433792 163.682726 152.433792 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 103.046847 147.56991 
+C 103.494486 147.56991 103.923851 147.442799 104.24038 147.216571 
+C 104.556908 146.990343 104.734757 146.68347 104.734757 146.363535 
+C 104.734757 146.043601 104.556908 145.736728 104.24038 145.5105 
+C 103.923851 145.284272 103.494486 145.157161 103.046847 145.157161 
+C 102.599208 145.157161 102.169843 145.284272 101.853314 145.5105 
+C 101.536785 145.736728 101.358937 146.043601 101.358937 146.363535 
+C 101.358937 146.68347 101.536785 146.990343 101.853314 147.216571 
+C 102.169843 147.442799 102.599208 147.56991 103.046847 147.56991 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #315efb"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 110.844993 147.56991 
+C 111.292632 147.56991 111.721997 147.442799 112.038526 147.216571 
+C 112.355055 146.990343 112.532903 146.68347 112.532903 146.363535 
+C 112.532903 146.043601 112.355055 145.736728 112.038526 145.5105 
+C 111.721997 145.284272 111.292632 145.157161 110.844993 145.157161 
+C 110.397354 145.157161 109.967989 145.284272 109.65146 145.5105 
+C 109.334932 145.736728 109.157083 146.043601 109.157083 146.363535 
+C 109.157083 146.68347 109.334932 146.990343 109.65146 147.216571 
+C 109.967989 147.442799 110.397354 147.56991 110.844993 147.56991 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #315efb"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 101.983463 153.239869 
+C 102.52063 153.239869 103.035869 153.087336 103.415703 152.815863 
+C 103.795537 152.54439 104.008956 152.176141 104.008956 151.79222 
+C 104.008956 151.408299 103.795537 151.040051 103.415703 150.768578 
+C 103.035869 150.497104 102.52063 150.344571 101.983463 150.344571 
+C 101.446297 150.344571 100.931058 150.497104 100.551224 150.768578 
+C 100.17139 151.040051 99.957971 151.408299 99.957971 151.79222 
+C 99.957971 152.176141 100.17139 152.54439 100.551224 152.815863 
+C 100.931058 153.087336 101.446297 153.239869 101.983463 153.239869 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #0b1636; stroke: #f8faff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 111.908377 153.239869 
+C 112.445543 153.239869 112.960782 153.087336 113.340616 152.815863 
+C 113.72045 152.54439 113.933869 152.176141 113.933869 151.79222 
+C 113.933869 151.408299 113.72045 151.040051 113.340616 150.768578 
+C 112.960782 150.497104 112.445543 150.344571 111.908377 150.344571 
+C 111.37121 150.344571 110.855971 150.497104 110.476137 150.768578 
+C 110.096303 151.040051 109.882884 151.408299 109.882884 151.79222 
+C 109.882884 152.176141 110.096303 152.54439 110.476137 152.815863 
+C 110.855971 153.087336 111.37121 153.239869 111.908377 153.239869 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #0b1636; stroke: #f8faff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 106.94592 142.563456 
+L 106.94592 140.572938 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #315efb; stroke-linecap: square"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 106.94592 140.874532 
+C 107.259267 140.874532 107.559823 140.785554 107.781393 140.627195 
+C 108.002963 140.468835 108.127457 140.254024 108.127457 140.03007 
+C 108.127457 139.806116 108.002963 139.591304 107.781393 139.432945 
+C 107.559823 139.274586 107.259267 139.185608 106.94592 139.185608 
+C 106.632573 139.185608 106.332017 139.274586 106.110447 139.432945 
+C 105.888877 139.591304 105.764383 139.806116 105.764383 140.03007 
+C 105.764383 140.254024 105.888877 140.468835 106.110447 140.627195 
+C 106.332017 140.785554 106.632573 140.874532 106.94592 140.874532 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #315efb"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 166.343487 147.56991 
+C 166.791126 147.56991 167.220491 147.442799 167.53702 147.216571 
+C 167.853548 146.990343 168.031397 146.68347 168.031397 146.363535 
+C 168.031397 146.043601 167.853548 145.736728 167.53702 145.5105 
+C 167.220491 145.284272 166.791126 145.157161 166.343487 145.157161 
+C 165.895848 145.157161 165.466483 145.284272 165.149954 145.5105 
+C 164.833425 145.736728 164.655577 146.043601 164.655577 146.363535 
+C 164.655577 146.68347 164.833425 146.990343 165.149954 147.216571 
+C 165.466483 147.442799 165.895848 147.56991 166.343487 147.56991 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #008fa8"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 174.141633 147.56991 
+C 174.589272 147.56991 175.018637 147.442799 175.335166 147.216571 
+C 175.651695 146.990343 175.829543 146.68347 175.829543 146.363535 
+C 175.829543 146.043601 175.651695 145.736728 175.335166 145.5105 
+C 175.018637 145.284272 174.589272 145.157161 174.141633 145.157161 
+C 173.693994 145.157161 173.264629 145.284272 172.9481 145.5105 
+C 172.631572 145.736728 172.453723 146.043601 172.453723 146.363535 
+C 172.453723 146.68347 172.631572 146.990343 172.9481 147.216571 
+C 173.264629 147.442799 173.693994 147.56991 174.141633 147.56991 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #008fa8"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 165.280103 153.239869 
+C 165.81727 153.239869 166.332509 153.087336 166.712343 152.815863 
+C 167.092177 152.54439 167.305596 152.176141 167.305596 151.79222 
+C 167.305596 151.408299 167.092177 151.040051 166.712343 150.768578 
+C 166.332509 150.497104 165.81727 150.344571 165.280103 150.344571 
+C 164.742937 150.344571 164.227698 150.497104 163.847864 150.768578 
+C 163.46803 151.040051 163.254611 151.408299 163.254611 151.79222 
+C 163.254611 152.176141 163.46803 152.54439 163.847864 152.815863 
+C 164.227698 153.087336 164.742937 153.239869 165.280103 153.239869 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #0b1636; stroke: #f8faff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 175.205017 153.239869 
+C 175.742183 153.239869 176.257422 153.087336 176.637256 152.815863 
+C 177.01709 152.54439 177.230509 152.176141 177.230509 151.79222 
+C 177.230509 151.408299 177.01709 151.040051 176.637256 150.768578 
+C 176.257422 150.497104 175.742183 150.344571 175.205017 150.344571 
+C 174.66785 150.344571 174.152611 150.497104 173.772777 150.768578 
+C 173.392943 151.040051 173.179524 151.408299 173.179524 151.79222 
+C 173.179524 152.176141 173.392943 152.54439 173.772777 152.815863 
+C 174.152611 153.087336 174.66785 153.239869 175.205017 153.239869 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #0b1636; stroke: #f8faff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 170.24256 142.563456 
+L 170.24256 140.572938 
+" clip-path="url(#p322c4b5006)" style="fill: none; stroke: #008fa8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 170.24256 140.874532 
+C 170.555907 140.874532 170.856463 140.785554 171.078033 140.627195 
+C 171.299603 140.468835 171.424097 140.254024 171.424097 140.03007 
+C 171.424097 139.806116 171.299603 139.591304 171.078033 139.432945 
+C 170.856463 139.274586 170.555907 139.185608 170.24256 139.185608 
+C 169.929213 139.185608 169.628657 139.274586 169.407087 139.432945 
+C 169.185517 139.591304 169.061023 139.806116 169.061023 140.03007 
+C 169.061023 140.254024 169.185517 140.468835 169.407087 140.627195 
+C 169.628657 140.785554 169.929213 140.874532 170.24256 140.874532 
+z
+" clip-path="url(#p322c4b5006)" style="fill: #008fa8"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_7">
+    <path d="M 326.663363 173.376 
+L 326.663363 48.384 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke-dasharray: 1.8,1.8; stroke-dashoffset: 0; stroke: #58677e; stroke-opacity: 0.8; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 316.224 63.569944 
+L 326.663363 63.569944 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke: #d9e2f2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 316.224 86.932935 
+L 334.819115 86.932935 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke: #d9e2f2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 316.224 110.295925 
+L 359.286372 110.295925 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke: #d9e2f2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 316.224 133.658916 
+L 391.909381 133.658916 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke: #d9e2f2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 316.224 157.021907 
+L 410.178265 157.021907 
+" clip-path="url(#pbea9904d9c)" style="fill: none; stroke: #d9e2f2; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="m5a53162e5f" d="M 0 0 
+L 0 2.3 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5a53162e5f" x="325.032212" y="173.376" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="325.032212" y="185.164203" transform="rotate(-0 325.032212 185.164203)" id="fig_robot_rendezvous_pilot_v75-text-0008">0.55</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="369.073274" y="173.376" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="369.073274" y="185.164203" transform="rotate(-0 369.073274 185.164203)" id="fig_robot_rendezvous_pilot_v75-text-0009">0.70</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="413.114336" y="173.376" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="413.114336" y="185.164203" transform="rotate(-0 413.114336 185.164203)" id="fig_robot_rendezvous_pilot_v75-text-0010">0.85</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="457.155398" y="173.376" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="457.155398" y="185.164203" transform="rotate(-0 457.155398 185.164203)" id="fig_robot_rendezvous_pilot_v75-text-0011">1.00</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="399.168" y="197.714203" transform="rotate(-0 399.168 197.714203)" id="fig_robot_rendezvous_pilot_v75-text-0012">One-step rendezvous probability</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17">
+      <defs>
+       <path id="m91d417baf7" d="M 0 0 
+L -2.3 0 
+" style="stroke: #d9e2f2; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#m91d417baf7" x="316.224" y="63.569944" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="310.924" y="66.814045" transform="rotate(-0 310.924 66.814045)" id="fig_robot_rendezvous_pilot_v75-text-0013">Classic · no comm</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m91d417baf7" x="316.224" y="86.932935" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="310.924" y="90.177036" transform="rotate(-0 310.924 90.177036)" id="fig_robot_rendezvous_pilot_v75-text-0014">Quantum · no comm</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m91d417baf7" x="316.224" y="110.295925" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="310.924" y="113.540027" transform="rotate(-0 310.924 113.540027)" id="fig_robot_rendezvous_pilot_v75-text-0015">Classic · A→B bit</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m91d417baf7" x="316.224" y="133.658916" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="310.924" y="136.903017" transform="rotate(-0 310.924 136.903017)" id="fig_robot_rendezvous_pilot_v75-text-0016">Classic · two bits</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m91d417baf7" x="316.224" y="157.021907" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #58677e" x="310.924" y="160.266008" transform="rotate(-0 310.924 160.266008)" id="fig_robot_rendezvous_pilot_v75-text-0017">Classic · locations</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_33">
+    <path d="M 316.224 173.376 
+L 482.112 173.376 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text data-containment="free" style="font-weight: 600; font-size: 10.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="316.224" y="39.29544" transform="rotate(-0 316.224 39.29544)" id="fig_robot_rendezvous_pilot_v75-text-0018">b</text>
+   </g>
+   <g id="text_17">
+    <text data-containment="free" style="font-weight: 600; font-size: 10.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="330.32448" y="39.29544" transform="rotate(-0 330.32448 39.29544)" id="fig_robot_rendezvous_pilot_v75-text-0019">Communication controls</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mdbf5e814b5" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #58677e; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#pbea9904d9c)">
+     <use xlink:href="#mdbf5e814b5" x="326.663363" y="63.569944" style="fill: #f8faff; stroke: #58677e; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="342.811752" y="65.783147" transform="rotate(-0 342.811752 65.783147)" id="fig_robot_rendezvous_pilot_v75-text-0020">0.556</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m6f11a2ce8b" d="M -0 4.242641 
+L 4.242641 0 
+L 0 -4.242641 
+L -4.242641 -0 
+z
+" style="stroke: #315efb; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#pbea9904d9c)">
+     <use xlink:href="#m6f11a2ce8b" x="334.819115" y="86.932935" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="350.967504" y="89.146138" transform="rotate(-0 350.967504 89.146138)" id="fig_robot_rendezvous_pilot_v75-text-0021">0.583</text>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m50c24ca2f6" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #008fa8; stroke-width: 1.35"/>
+    </defs>
+    <g clip-path="url(#pbea9904d9c)">
+     <use xlink:href="#m50c24ca2f6" x="359.286372" y="110.295925" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="375.434761" y="112.509128" transform="rotate(-0 375.434761 112.509128)" id="fig_robot_rendezvous_pilot_v75-text-0022">0.667</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pbea9904d9c)">
+     <use xlink:href="#m50c24ca2f6" x="391.909381" y="133.658916" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="408.05777" y="135.872119" transform="rotate(-0 408.05777 135.872119)" id="fig_robot_rendezvous_pilot_v75-text-0023">0.778</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#pbea9904d9c)">
+     <use xlink:href="#m50c24ca2f6" x="457.155398" y="157.021907" style="fill: #f8faff; stroke: #008fa8; stroke-width: 1.35"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #0b1636" x="441.007009" y="159.23511" transform="rotate(-0 441.007009 159.23511)" id="fig_robot_rendezvous_pilot_v75-text-0024">1.000</text>
+   </g>
+   <g id="text_23">
+    <!-- ideal gain $=1/36$ -->
+    <g style="fill: #315efb" transform="translate(374.5924 23.3856)">
+     <text id="fig_robot_rendezvous_pilot_v75-text-0025" data-containment="free">
+      <tspan x="0" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">i</tspan>
+      <tspan x="2.640991" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">d</tspan>
+      <tspan x="7.390976" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">e</tspan>
+      <tspan x="11.608963" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">a</tspan>
+      <tspan x="15.82695" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">l</tspan>
+      <tspan x="18.467941" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb"> </tspan>
+      <tspan x="20.842941" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">g</tspan>
+      <tspan x="25.592926" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">a</tspan>
+      <tspan x="29.810913" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">i</tspan>
+      <tspan x="32.451904" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb">n</tspan>
+      <tspan x="37.201889" y="-0.15625" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #315efb"> </tspan>
+      <tspan x="40.948688" y="-0.15625" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #315efb">=</tspan>
+      <tspan x="48.827979" y="-0.15625" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #315efb">1</tspan>
+      <tspan x="53.577963" y="-0.15625" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #315efb">/</tspan>
+      <tspan x="56.218954" y="-0.15625" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #315efb">3</tspan>
+      <tspan x="60.968939" y="-0.15625" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #315efb">6</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_22">
+    <path d="M 77.76 325.646222 
+L 440.64 325.646222 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #0b1636; stroke-opacity: 0.7; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="102.786207" y="330.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="102.786207" y="342.412203" transform="rotate(-0 102.786207 342.412203)" id="fig_robot_rendezvous_pilot_v75-text-0026">0.90</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="227.917241" y="330.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="227.917241" y="342.412203" transform="rotate(-0 227.917241 342.412203)" id="fig_robot_rendezvous_pilot_v75-text-0027">0.94</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="290.482759" y="330.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="290.482759" y="342.412203" transform="rotate(-0 290.482759 342.412203)" id="fig_robot_rendezvous_pilot_v75-text-0028">0.96</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="353.048276" y="330.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="353.048276" y="342.412203" transform="rotate(-0 353.048276 342.412203)" id="fig_robot_rendezvous_pilot_v75-text-0029">0.98</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m5a53162e5f" x="415.613793" y="330.624" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="415.613793" y="342.412203" transform="rotate(-0 415.613793 342.412203)" id="fig_robot_rendezvous_pilot_v75-text-0030">1.00</text>
+     </g>
+    </g>
+    <g id="text_29">
+     <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #0b1636" x="259.2" y="354.962203" transform="rotate(-0 259.2 354.962203)" id="fig_robot_rendezvous_pilot_v75-text-0031">Pair-visibility center</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m91d417baf7" x="77.76" y="325.646222" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #315efb" x="72.46" y="328.890324" transform="rotate(-0 72.46 328.890324)" id="fig_robot_rendezvous_pilot_v75-text-0032">0.000</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m91d417baf7" x="77.76" y="300.757333" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #315efb" x="72.46" y="304.001435" transform="rotate(-0 72.46 304.001435)" id="fig_robot_rendezvous_pilot_v75-text-0033">0.005</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m91d417baf7" x="77.76" y="275.868444" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #315efb" x="72.46" y="279.112546" transform="rotate(-0 72.46 279.112546)" id="fig_robot_rendezvous_pilot_v75-text-0034">0.010</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m91d417baf7" x="77.76" y="250.979556" style="fill: #d9e2f2; stroke: #d9e2f2; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: end; fill: #315efb" x="72.46" y="254.223657" transform="rotate(-0 72.46 254.223657)" id="fig_robot_rendezvous_pilot_v75-text-0035">0.015</text>
+     </g>
+    </g>
+    <g id="text_34">
+     <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #315efb" x="45.014297" y="290.304" transform="rotate(-90 45.014297 290.304)" id="fig_robot_rendezvous_pilot_v75-text-0036">Full − classical net utility</text>
+    </g>
+   </g>
+   <g id="patch_34">
+    <path d="M 77.76 330.624 
+L 77.76 249.984 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 77.76 330.624 
+L 440.64 330.624 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_35">
+    <text data-containment="free" style="font-weight: 600; font-size: 10.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="77.76" y="209.0628" transform="rotate(-0 77.76 209.0628)" id="fig_robot_rendezvous_pilot_v75-text-0037">c</text>
+   </g>
+   <g id="text_36">
+    <text data-containment="free" style="font-weight: 600; font-size: 10.8px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #0b1636" x="108.6048" y="209.0628" transform="rotate(-0 108.6048 209.0628)" id="fig_robot_rendezvous_pilot_v75-text-0038">Resource-adjusted pilot</text>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 102.786207 325.646222 
+L 102.786207 325.646222 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35"/>
+    <path d="M 227.917241 325.646222 
+L 227.917241 325.646222 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35"/>
+    <path d="M 290.482759 324.719604 
+L 290.482759 324.67674 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35"/>
+    <path d="M 353.048276 314.367295 
+L 353.048276 314.045384 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35"/>
+    <path d="M 415.613793 260.814967 
+L 415.613793 260.443045 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35"/>
+   </g>
+   <g id="line2d_32">
+    <defs>
+     <path id="mc1fd2becc0" d="M 2 0 
+L -2 -0 
+" style="stroke: #315efb; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pcd314728a4)">
+     <use xlink:href="#mc1fd2becc0" x="102.786207" y="325.646222" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="227.917241" y="325.646222" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="290.482759" y="324.719604" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="353.048276" y="314.367295" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="415.613793" y="260.814967" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="line2d_33">
+    <g clip-path="url(#pcd314728a4)">
+     <use xlink:href="#mc1fd2becc0" x="102.786207" y="325.646222" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="227.917241" y="325.646222" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="290.482759" y="324.67674" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="353.048276" y="314.045384" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#mc1fd2becc0" x="415.613793" y="260.443045" style="fill: #315efb; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #315efb" x="85.0176" y="232.280203" transform="rotate(-0 85.0176 232.280203)" id="fig_robot_rendezvous_pilot_v75-text-0039">○ utility</text>
+   </g>
+   <g id="text_38">
+    <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #008fa8" x="193.8816" y="232.280203" transform="rotate(-0 193.8816 232.280203)" id="fig_robot_rendezvous_pilot_v75-text-0040">◇ pair use (%)</text>
+   </g>
+   <g id="text_39">
+    <!-- gate: $\nu&gt;0.972$ · $c=0.085$ -->
+    <g style="fill: #58677e" transform="translate(85.0176 248.475)">
+     <text id="fig_robot_rendezvous_pilot_v75-text-0041" data-containment="free">
+      <tspan x="0" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">g</tspan>
+      <tspan x="4.749985" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">a</tspan>
+      <tspan x="8.967972" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">t</tspan>
+      <tspan x="11.608963" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">e</tspan>
+      <tspan x="15.82695" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">:</tspan>
+      <tspan x="18.467941" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="55.933966" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="58.308966" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">·</tspan>
+      <tspan x="60.683966" y="-0.125" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="20.842941" y="-0.125" style="font-style: italic; font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">ν</tspan>
+      <tspan x="63.058966" y="-0.125" style="font-style: italic; font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">c</tspan>
+      <tspan x="26.679736" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">&gt;</tspan>
+      <tspan x="34.559027" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">0</tspan>
+      <tspan x="39.309012" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">.</tspan>
+      <tspan x="41.684012" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">9</tspan>
+      <tspan x="46.433997" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">7</tspan>
+      <tspan x="51.183981" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">2</tspan>
+      <tspan x="68.648752" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">=</tspan>
+      <tspan x="76.528043" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">0</tspan>
+      <tspan x="81.278027" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">.</tspan>
+      <tspan x="83.653027" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">0</tspan>
+      <tspan x="88.403012" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">8</tspan>
+      <tspan x="93.152997" y="-0.125" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">5</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_40">
+    <!-- $v=2$ · high risk · 30 seeds -->
+    <g style="fill: #58677e" transform="translate(277.344 248.475)">
+     <text id="fig_robot_rendezvous_pilot_v75-text-0042" data-containment="free">
+      <tspan x="0" y="-0.1875" style="font-style: italic; font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">v</tspan>
+      <tspan x="5.589786" y="-0.1875" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">=</tspan>
+      <tspan x="13.469077" y="-0.1875" style="font-size: 9.5px; font-family: 'STIXGeneral'; fill: #58677e">2</tspan>
+      <tspan x="18.219061" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="20.594061" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">·</tspan>
+      <tspan x="22.969061" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="25.344061" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">h</tspan>
+      <tspan x="30.094046" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">i</tspan>
+      <tspan x="32.735037" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">g</tspan>
+      <tspan x="37.485022" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">h</tspan>
+      <tspan x="42.235007" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="44.610007" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">r</tspan>
+      <tspan x="47.773505" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">i</tspan>
+      <tspan x="50.414496" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">s</tspan>
+      <tspan x="54.109991" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">k</tspan>
+      <tspan x="58.859976" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="61.234976" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">·</tspan>
+      <tspan x="63.609976" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="65.984976" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">3</tspan>
+      <tspan x="70.734961" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">0</tspan>
+      <tspan x="75.484946" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e"> </tspan>
+      <tspan x="77.859946" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">s</tspan>
+      <tspan x="81.555441" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">e</tspan>
+      <tspan x="85.773428" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">e</tspan>
+      <tspan x="89.991415" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">d</tspan>
+      <tspan x="94.7414" y="-0.1875" style="font-size: 9.5px; font-family: 'Nimbus Roman'; fill: #58677e">s</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <path d="M 102.786207 325.646222 
+L 227.917241 325.646222 
+L 290.482759 324.699072 
+L 353.048276 314.206662 
+L 415.613793 260.627953 
+" clip-path="url(#pcd314728a4)" style="fill: none; stroke: #315efb; stroke-width: 1.35; stroke-linecap: square"/>
+    <defs>
+     <path id="m92ec47ab7d" d="M 0 2.1 
+C 0.556927 2.1 1.091118 1.878731 1.484924 1.484924 
+C 1.878731 1.091118 2.1 0.556927 2.1 0 
+C 2.1 -0.556927 1.878731 -1.091118 1.484924 -1.484924 
+C 1.091118 -1.878731 0.556927 -2.1 0 -2.1 
+C -0.556927 -2.1 -1.091118 -1.878731 -1.484924 -1.484924 
+C -1.878731 -1.091118 -2.1 -0.556927 -2.1 0 
+C -2.1 0.556927 -1.878731 1.091118 -1.484924 1.484924 
+C -1.091118 1.878731 -0.556927 2.1 0 2.1 
+z
+" style="stroke: #315efb; stroke-width: 1.1"/>
+    </defs>
+    <g clip-path="url(#pcd314728a4)">
+     <use xlink:href="#m92ec47ab7d" x="102.786207" y="325.646222" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m92ec47ab7d" x="227.917241" y="325.646222" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m92ec47ab7d" x="290.482759" y="324.699072" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m92ec47ab7d" x="353.048276" y="314.206662" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+     <use xlink:href="#m92ec47ab7d" x="415.613793" y="260.627953" style="fill: #f8faff; stroke: #315efb; stroke-width: 1.1"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="matplotlib.axis_5">
+    <g id="ytick_10">
+     <g id="line2d_35">
+      <defs>
+       <path id="m0cdfb6c71a" d="M 0 0 
+L 2.3 0 
+" style="stroke: #008fa8; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#m0cdfb6c71a" x="440.64" y="327.117913" style="fill: #008fa8; stroke: #008fa8; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #008fa8" x="445.94" y="330.362015" transform="rotate(-0 445.94 330.362015)" id="fig_robot_rendezvous_pilot_v75-text-0043">0</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m0cdfb6c71a" x="440.64" y="303.744" style="fill: #008fa8; stroke: #008fa8; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #008fa8" x="445.94" y="306.988102" transform="rotate(-0 445.94 306.988102)" id="fig_robot_rendezvous_pilot_v75-text-0044">20</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m0cdfb6c71a" x="440.64" y="280.370087" style="fill: #008fa8; stroke: #008fa8; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #008fa8" x="445.94" y="283.614189" transform="rotate(-0 445.94 283.614189)" id="fig_robot_rendezvous_pilot_v75-text-0045">40</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m0cdfb6c71a" x="440.64" y="256.996174" style="fill: #008fa8; stroke: #008fa8; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: start; fill: #008fa8" x="445.94" y="260.240275" transform="rotate(-0 445.94 260.240275)" id="fig_robot_rendezvous_pilot_v75-text-0046">60</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 102.786207 327.117913 
+L 102.786207 327.117913 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke: #008fa8; stroke-width: 1.15"/>
+    <path d="M 227.917241 327.117913 
+L 227.917241 327.117913 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke: #008fa8; stroke-width: 1.15"/>
+    <path d="M 290.482759 323.89037 
+L 290.482759 323.773496 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke: #008fa8; stroke-width: 1.15"/>
+    <path d="M 353.048276 311.20282 
+L 353.048276 310.746824 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke: #008fa8; stroke-width: 1.15"/>
+    <path d="M 415.613793 259.443238 
+L 415.613793 259.079374 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke: #008fa8; stroke-width: 1.15"/>
+   </g>
+   <g id="line2d_39">
+    <defs>
+     <path id="m4446b83b84" d="M 2 0 
+L -2 -0 
+" style="stroke: #008fa8"/>
+    </defs>
+    <g clip-path="url(#pee89c67827)">
+     <use xlink:href="#m4446b83b84" x="102.786207" y="327.117913" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="227.917241" y="327.117913" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="290.482759" y="323.89037" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="353.048276" y="311.20282" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="415.613793" y="259.443238" style="fill: #008fa8; stroke: #008fa8"/>
+    </g>
+   </g>
+   <g id="line2d_40">
+    <g clip-path="url(#pee89c67827)">
+     <use xlink:href="#m4446b83b84" x="102.786207" y="327.117913" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="227.917241" y="327.117913" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="290.482759" y="323.773496" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="353.048276" y="310.746824" style="fill: #008fa8; stroke: #008fa8"/>
+     <use xlink:href="#m4446b83b84" x="415.613793" y="259.079374" style="fill: #008fa8; stroke: #008fa8"/>
+    </g>
+   </g>
+   <g id="line2d_41">
+    <path d="M 102.786207 327.117913 
+L 227.917241 327.117913 
+L 290.482759 323.833294 
+L 353.048276 310.982706 
+L 415.613793 259.263249 
+" clip-path="url(#pee89c67827)" style="fill: none; stroke-dasharray: 3.45,2.3; stroke-dashoffset: 0; stroke: #008fa8; stroke-width: 1.15"/>
+    <defs>
+     <path id="m7f39bb7c10" d="M -0 2.687006 
+L 2.687006 0 
+L 0 -2.687006 
+L -2.687006 -0 
+z
+" style="stroke: #008fa8; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pee89c67827)">
+     <use xlink:href="#m7f39bb7c10" x="102.786207" y="327.117913" style="fill: #f8faff; stroke: #008fa8; stroke-linejoin: miter"/>
+     <use xlink:href="#m7f39bb7c10" x="227.917241" y="327.117913" style="fill: #f8faff; stroke: #008fa8; stroke-linejoin: miter"/>
+     <use xlink:href="#m7f39bb7c10" x="290.482759" y="323.833294" style="fill: #f8faff; stroke: #008fa8; stroke-linejoin: miter"/>
+     <use xlink:href="#m7f39bb7c10" x="353.048276" y="310.982706" style="fill: #f8faff; stroke: #008fa8; stroke-linejoin: miter"/>
+     <use xlink:href="#m7f39bb7c10" x="415.613793" y="259.263249" style="fill: #f8faff; stroke: #008fa8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_36">
+    <path d="M 77.76 330.624 
+L 440.64 330.624 
+" style="fill: none; stroke: #d9e2f2; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_45">
+   <text data-containment="free" style="font-size: 9.5px; font-family: 'Nimbus Roman No9 L', 'Nimbus Roman', 'TeX Gyre Termes', 'Times New Roman', serif; text-anchor: middle; fill: #58677e" x="259.2" y="383.23275" transform="rotate(-0 259.2 383.23275)" id="fig_robot_rendezvous_pilot_v75-text-0047">Pilot scope: labelled K3 · one synchronous move · check-later · exact expected scoring; no robot or QPU was run.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p322c4b5006">
+   <rect x="12.96" y="48.384" width="191.808" height="137.088"/>
+  </clipPath>
+  <clipPath id="pbea9904d9c">
+   <rect x="316.224" y="48.384" width="165.888" height="124.992"/>
+  </clipPath>
+  <clipPath id="pcd314728a4">
+   <rect x="77.76" y="249.984" width="362.88" height="80.64"/>
+  </clipPath>
+  <clipPath id="pee89c67827">
+   <rect x="77.76" y="249.984" width="362.88" height="80.64"/>
+  </clipPath>
+ </defs>
+</svg>

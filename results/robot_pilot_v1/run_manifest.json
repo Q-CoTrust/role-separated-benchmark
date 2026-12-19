@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-08-28T13:29:37.630154+00:00",
+  "evidence_scope": "synthetic finite-pair-stock pilot with exact expected rendezvous scoring; no robot, QPU, communication network, or human participant",
+  "experiment_id": "qcotrust_k3_robot_pilot_v1",
+  "literature_anchor": {
+    "citation": "Tucker et al., New Journal of Physics 26, 093038 (2024)",
+    "doi": "10.1088/1367-2630/ad78f8",
+    "protocol_equations": "Eqs. (4), (7), (10), and (11)"
+  },
+  "missions_per_seed": 20000,
+  "n_seed_rows": 150,
+  "n_seeds": 30,
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+  "protocol": {
+    "classical_action": "lower_or_higher_labelled_neighbour",
+    "decision_time_communication": "none",
+    "graph": "K3",
+    "measurement_angles_radians": [
+      0.0,
+      1.0471975511965976,
+      2.0943951023931953
+    ],
+    "meeting_on_edge_allowed": false,
+    "moves": 1,
+    "players": 2,
+    "quantum_state": "Bell_Phi_plus",
+    "same_start_check": "check_later",
+    "start_distribution": "independent_uniform_including_same_vertex",
+    "waiting_allowed": false
+  },
+  "python": "3.12.13",
+  "scoring": "exact expected success conditional on simulated pair stock",
+  "visibility_centers": [
+    0.9,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+  ],
+  "wall_seconds": 53.62774437799999
+}
