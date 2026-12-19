@@ -43,7 +43,7 @@ The assembly check ran on Python 3.12.16 with the package versions in [requireme
 | Tables and macros generated from stored CSVs | All nine files matched the [source-bundle hashes](TABLES.sha256) |
 | Quantitative plots | Four PDF renders agreed at 150 dpi. Figure 2 was typeset with Inkscape. The regenerated Matplotlib layout differs. Its underlying seed outcomes and learning curves were verified separately. |
 
-The rebuilt files are exported to a new directory. Timestamps, execution times, plot metadata and fonts can differ across systems. The archive supports computational reproduction of the results in the available camera-ready materials. Exact identity with a file uploaded to a submission portal remains unverified.
+The rebuilt files are exported to a new directory. For newly generated tables and CSV comparisons, the verification scripts normalize Windows CRLF line endings to LF before comparison. All 66 original inputs are checked byte for byte. Timestamps, execution times, plot metadata and fonts can differ across systems. The archive supports computational reproduction of the results in the available camera-ready materials. Exact identity with a file uploaded to a submission portal remains unverified.
 
 ## Preservation
 

@@ -6,5 +6,8 @@ configs/** -text
 tests/** -text
 scripts/** -text
 requirements.txt -text
+FROZEN.sha256 text eol=lf
+docs/TABLES.sha256 text eol=lf
+Makefile text eol=lf
 *.png binary
 *.pdf binary
